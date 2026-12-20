@@ -1,0 +1,26 @@
+% UnderBranch 默认中文论文。推荐 XeLaTeX + BibTeX。
+\documentclass[UTF8,fontset=fandol,zihao=-4,a4paper]{ctexart}
+\input{layout.tex}
+\let\UnderBranchBaseNormalSize\normalsize
+\renewcommand\normalsize{\UnderBranchBaseNormalSize\zihao{4}}
+\AtBeginDocument{\normalsize}
+\input{metadata.tex}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文以课程实验为例，介绍研究问题、方法和验证过程。请将本段替换为论文摘要。
+
+\noindent\textbf{关键词}\quad 学术写作；实验设计；结果分析
+\end{abstract}
+
+\tableofcontents
+\clearpage
+\input{chapters/01-introduction.tex}
+\input{chapters/02-method.tex}
+\input{chapters/03-experiment.tex}
+\input{chapters/04-results.tex}
+\input{chapters/05-conclusion.tex}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

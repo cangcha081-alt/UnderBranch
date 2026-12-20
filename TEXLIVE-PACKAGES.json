@@ -1,0 +1,2751 @@
+{
+  "compilation_snapshot_sha512": "c420dc7f4b1d3112b2bfd42328c163448b0665dfcaca5107f13e79ba94fb697a6f19ae7de353527eb7f945198756f9eaa201c80265369d82ab8759dc2dfb7aed",
+  "metadata_counts": {
+    "artistic2": 1,
+    "bsd": 2,
+    "bsd3": 8,
+    "cc-by-4": 1,
+    "collection": 3,
+    "gfl": 2,
+    "gpl": 8,
+    "gpl ofl lppl": 1,
+    "gpl2": 5,
+    "gpl2+": 1,
+    "gpl2+ lppl1.3 other-free": 1,
+    "gpl3+fe": 1,
+    "knuth": 7,
+    "lgpl2.1": 1,
+    "lppl": 8,
+    "lppl gpl": 1,
+    "lppl1": 8,
+    "lppl1.1": 1,
+    "lppl1.2": 3,
+    "lppl1.3": 48,
+    "lppl1.3c": 57,
+    "lppl1.3c gpl2 fdl": 1,
+    "lppl1.3c gpl2+ fdl": 1,
+    "lppl1.3c other-free": 1,
+    "mit": 3,
+    "ofl": 2,
+    "ofl apache2 lppl1.3": 1,
+    "other-free": 14,
+    "other-free cc-by-sa-4": 1,
+    "pd": 6,
+    "x11": 1,
+    "未标注": 54
+  },
+  "packages": [
+    {
+      "archive": "archive/acmart.r81302.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "2d018d4b0584266a762e32a59449c9f7ff55eaa5f101de8e247286b3fd58aa4b77285aff70cffdf1693f2c84cd2b981c52a759ef24df3e40b4f1c2b2676b7497",
+      "containersize": "44340",
+      "depends": [],
+      "name": "acmart",
+      "revision": "81302"
+    },
+    {
+      "archive": "archive/adobemapping.r66552.tar.xz",
+      "catalogue-license": "bsd",
+      "containerchecksum": "363f7fd337e5a34737608a2bc37521bb526ce726f5c9b5b4d08416e534448306002bc7af1be3f5e6fefcaba16ffc2260c4dea8a486d44dbccad577fb04d6da5b",
+      "containersize": "2178116",
+      "depends": [],
+      "name": "adobemapping",
+      "revision": "66552"
+    },
+    {
+      "archive": "archive/ae.r79618.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "b1b980c1c7196c3a67676a02cc0b9e8149a0ee7bed2b8017086209d44d17b7a4a68cb87364ea9f21ae326d6adbbb5680721f18d8ed33b80b0279e4f7625763d1",
+      "containersize": "57336",
+      "depends": [],
+      "name": "ae",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/aliascnt.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "48a5c67aa6c86de0fbda91b33e6c9c0c2990f58bfc6f32e7c7eef21fc81b3a8f6b63686f53c78a71854b7937d54b67ff3256dfa3de4976fd85fa7e37e6cb2331",
+      "containersize": "1636",
+      "depends": [],
+      "name": "aliascnt",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/amscls.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "84f4f0dcd7844ed51c6f2ab5bfb97b78e4beabd77f6f037ba2b853fd048646f746a4b39218a0b36e5f67a63d563046a2c4aa2169c3131577f369927659531792",
+      "containersize": "32244",
+      "depends": [],
+      "name": "amscls",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/amsfonts.r77682.tar.xz",
+      "catalogue-license": "ofl",
+      "containerchecksum": "be514397b9844ae4a4f2e4f8c79d78e8b3b434bacffc18ccde3cbca462bfc49cbf7affd75b70fb013266c00f8f9be8636729ee18ee1274b0241ad74293751450",
+      "containersize": "3626284",
+      "depends": [],
+      "name": "amsfonts",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/amsmath.r80868.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "e86ea09fbde28557ee62aa7efe9153850591bda991f94b2eb8544e15a61d1bc6f995323f621cc35a80eb300bc03c6b265fba0b76844c932a7d96109c8d7a7ae4",
+      "containersize": "31748",
+      "depends": [],
+      "name": "amsmath",
+      "revision": "80868"
+    },
+    {
+      "archive": "archive/apa7.r63974.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "48765b391fc91c657666a94c4e903b3e3f93f0620ab561e6e7a29ce1c03ec52674f33dc314136a0ed35e2cec427e94b6365cfe64b1d50625f443dab6f20eddaf",
+      "containersize": "14252",
+      "depends": [],
+      "name": "apa7",
+      "revision": "63974"
+    },
+    {
+      "archive": "archive/arphic.r15878.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "2d4c0f91dd483df95bf91056e4d7cbc28b681fc9f42704cdbff297ceb4f8110affbed879cc8b15061c309764e1fdcce01fd47c2d742df441ed191f83a065538b",
+      "containersize": "27383316",
+      "depends": [],
+      "name": "arphic",
+      "revision": "15878"
+    },
+    {
+      "archive": "archive/atbegshi.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "35d16e9d0566ec7bf7928fc443f763a942e9e93499dbed4d83416bfa33cf39dd0a6003dfb3f220cac5b28b950bb3224887ffeeab94ba744098b63d23187fd66b",
+      "containersize": "4748",
+      "depends": [],
+      "name": "atbegshi",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/atveryend.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "bf4e066a4b8c3a346471234ba1708a9c770d5ec761bfdd04beadff150b6b2be93bfc9f5756b4213059f65f8dc514d395afa021c1581dc786cc4fab5e0415fd15",
+      "containersize": "1184",
+      "depends": [],
+      "name": "atveryend",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/auxhook.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "0a81cff4887cad14b89839c85ef3ed7be06eebbe4c105b28b17f58198d04d630ea2351b9bc6bd7a10a5590bf2a1a660cd5d388b45a9180e01d72dbaada53742b",
+      "containersize": "1684",
+      "depends": [],
+      "name": "auxhook",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/babel.r81049.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "46c00c19ba9118bfbc0a50a27d1e84976ff5c397c8d902c37ce2dd60a92cbee09740a40dedd03cebc008095fb531606b1acbb1b5cb81aa397292d11e4e5265a0",
+      "containersize": "254548",
+      "depends": [],
+      "name": "babel",
+      "revision": "81049"
+    },
+    {
+      "archive": "archive/babel-english.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "7fd348777fef761e1a3b89b729ee0b89a20331d1cd7637a9a809043f2397b0cc3e889925967bf221824e245ea1f2ecdb4598e6568fa76b34fdaa6976b6e31f31",
+      "containersize": "3032",
+      "depends": [
+        "hyphen-english"
+      ],
+      "name": "babel-english",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/babelbib.r76790.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "78a76d174eade2a6baae13dd52cf7a25c824f832e7925804abf9e35846655f9eadf5430531e7e2f512e8b8b902dabac7b3a66e3f8dd58ece8bc544421412fbc7",
+      "containersize": "27244",
+      "depends": [],
+      "name": "babelbib",
+      "revision": "76790"
+    },
+    {
+      "archive": "archive/backref.r80953.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "5d00f13d8a1360bf60c3080a9c3c330f474c6029938953ecb261d58fdab0b800f30e83c56cf5949129eb6a7615a469590cc0739b9ba22eff05351c4e66097668",
+      "containersize": "3712",
+      "depends": [],
+      "name": "backref",
+      "revision": "80953"
+    },
+    {
+      "archive": "archive/beamer.r80053.tar.xz",
+      "catalogue-license": "lppl1.3c gpl2+ fdl",
+      "containerchecksum": "9891fe308fcd19d8445b27f2bd2cde5e3f17c8162ed663954e5bbb336aa92709f2e6d28473c87390a6f398e4f8bb425682f757df0f968e3f7c88261e2ca7b92b",
+      "containersize": "168604",
+      "depends": [
+        "amscls",
+        "amsfonts",
+        "amsmath",
+        "atbegshi",
+        "etoolbox",
+        "geometry",
+        "hyperref",
+        "iftex",
+        "pgf",
+        "translator",
+        "xcolor"
+      ],
+      "name": "beamer",
+      "revision": "80053"
+    },
+    {
+      "archive": "archive/biber.r81398.tar.xz",
+      "catalogue-license": "artistic2",
+      "containerchecksum": "1e6509cdcc78fdb0a86e0a30198d33812797dca2f1e7b6b6ebc9b4eb8344b4b188c8c5f96bad3b5fd765a55280a2b95e62b7d09cd6988293cd9a82646a609006",
+      "containersize": "724",
+      "depends": [
+        "biber.windows"
+      ],
+      "name": "biber",
+      "revision": "81398"
+    },
+    {
+      "archive": "archive/biber.windows.r81398.tar.xz",
+      "containerchecksum": "581521bdfc97ded828ff3d9575ab8b450f6d55a4429f0b55c3e299c8b948b1ff635dd4ce7735e5393dc45937f251b519ca212e3fc2e77c955d4d92bff4cc0dc5",
+      "containersize": "24399136",
+      "depends": [],
+      "name": "biber.windows",
+      "revision": "81398"
+    },
+    {
+      "archive": "archive/biblatex.r81371.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "640ea9e649955dd55b8a5960f412d9c4fd04b86a95e2094c6422af069f41210c15a236f7dc96d849741f2793267948790669f05ad5219cdb05993d256c3b43eb",
+      "containersize": "260372",
+      "depends": [
+        "etoolbox",
+        "kvoptions",
+        "logreq",
+        "pdftexcmds",
+        "url"
+      ],
+      "name": "biblatex",
+      "revision": "81371"
+    },
+    {
+      "archive": "archive/biblatex-apa.r76158.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "a221d318d9db67c72014bd502f7c7cc3db7bbe2ef803302a34c6c12ac9c28b4f624a5e30dd414a93b67f3efed240a924127d4d5e03db1b8bb7868b919fdf6503",
+      "containersize": "36384",
+      "depends": [],
+      "name": "biblatex-apa",
+      "revision": "76158"
+    },
+    {
+      "archive": "archive/bibtex.r77830.tar.xz",
+      "catalogue-license": "knuth",
+      "containerchecksum": "caf442c0fd7cf927741171f53a765d94b2c9547a866061cf496f5051bac4decabfc35bb9c81eeb9d9c0ac60f8c8e0adbe044e5d02bba8b96cdecb2119d48dd38",
+      "containersize": "14896",
+      "depends": [
+        "bibtex.windows",
+        "kpathsea"
+      ],
+      "name": "bibtex",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/bibtex.windows.r77973.tar.xz",
+      "containerchecksum": "491e052faad70d0ade24874ca59ed4f313056c48e7589b840d1be10a756cf097d0b5bc5bd28a9cbd90218e3981f7309cd15be06bdaab22b2efc55abaabadca1c",
+      "containersize": "49704",
+      "depends": [],
+      "name": "bibtex.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/bigintcalc.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "e7230b29a08d1ef9d84254eff59c4db1dce1a9afd2a8d70f8e71c14f34a2d8fdd7f87840d2df055fba1821170504a2519bc7d73e719cca33cc03e74e171a62c1",
+      "containersize": "6532",
+      "depends": [],
+      "name": "bigintcalc",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/bitset.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "fec1098a0affe5ac333cf813ed2183b7c2975ffd9f1dc281bcc7f9c608592ce5139b40b5b65363378d079b9bb77ae4a837916d6641476f312f681815ad4141fa",
+      "containersize": "5736",
+      "depends": [
+        "bigintcalc"
+      ],
+      "name": "bitset",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/bookmark.r80800.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "3bbe5ee2fb297396cf5fb9b356629cfc093126ff35f5068971e490b7f57978c0f150de2ade8600f6029854548dcbe4c7e886b7bc69207c6f7e27662cbad1b06e",
+      "containersize": "8396",
+      "depends": [],
+      "name": "bookmark",
+      "revision": "80800"
+    },
+    {
+      "archive": "archive/booktabs.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "9e0175d459c29cb5c13cbcdb966c45ef253c775f45d156ac5874bdf0b866e89652851411d9425e09c19287fb35bc255d588a3c59237b9d03179c0b91ba36ace7",
+      "containersize": "2208",
+      "depends": [],
+      "name": "booktabs",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/caption.r79618.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "1d6fc7c2ca079fdeb6c6680d1cd7da86877fc4d4bfbca269fc4ebd58718e210856d52b17bc7599e6c3fb181c41ae8e45302ba86fe056f6c83fdfb513227041fe",
+      "containersize": "61612",
+      "depends": [],
+      "name": "caption",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/carlisle.r79618.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "d3ae69795c55ddfc5c5e61da322fcb9f33ab54315a32bc8c774a84301a7f78fabb2192d2774039e648843169b3403e322aba6b34a14e0e77a5117e9880ed332a",
+      "containersize": "8692",
+      "depends": [],
+      "name": "carlisle",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/chinese-jfm.r57758.tar.xz",
+      "catalogue-license": "mit",
+      "containerchecksum": "28dc8b70bf5e97a4e31defe09a16805a57054a019fa7908f6dda7ecededd8a37bff3f782d04a7c2fb72ec17ee1695d5a5a68daf3a159092080e5a7d667b4c9e1",
+      "containersize": "2492",
+      "depends": [],
+      "name": "chinese-jfm",
+      "revision": "57758"
+    },
+    {
+      "archive": "archive/cjk.r60865.tar.xz",
+      "catalogue-license": "gpl2",
+      "containerchecksum": "b13712912e479dab68cab9027042be8cb11047ebf9c034f532c857e83d28f19dfea5a1748685cfe1847c7372f2d0982f79736525694d937c88962c5262094585",
+      "containersize": "58480",
+      "depends": [
+        "arphic",
+        "cns",
+        "garuda-c90",
+        "norasi-c90",
+        "uhc",
+        "wadalab"
+      ],
+      "name": "cjk",
+      "revision": "60865"
+    },
+    {
+      "archive": "archive/cjkpunct.r41119.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "cb44aa3386cd79f05980e5402adcbbf9f8b67fa76bdd5b293063fe9810520edbdf243656cfb54fe17d6ca43d405e6b16e8012eda63bae3cb3d8fc0f7755e2551",
+      "containersize": "4060",
+      "depends": [],
+      "name": "cjkpunct",
+      "revision": "41119"
+    },
+    {
+      "archive": "archive/cm.r57963.tar.xz",
+      "catalogue-license": "knuth",
+      "containerchecksum": "e65b2096ca183ca21d8ff987489223bc98750fcbaf4f9f9a9996f5153a76c5587d1ad77693234d02f80753b8b8cb86fd957514f82065bd7aab9eb64bad9003a3",
+      "containersize": "238064",
+      "depends": [],
+      "name": "cm",
+      "revision": "57963"
+    },
+    {
+      "archive": "archive/cns.r45677.tar.xz",
+      "catalogue-license": "pd",
+      "containerchecksum": "0b3645da07e0fc9482cfeddd93f949e18dc12b6aa02e5a6c45669f3d5f7f25d5fa7ff4992f40b9b71894e21b5b1855999ba8e1b130be27e8b7001444ed30db0f",
+      "containersize": "2985692",
+      "depends": [],
+      "name": "cns",
+      "revision": "45677"
+    },
+    {
+      "archive": "archive/collection-basic.r72890.tar.xz",
+      "containerchecksum": "f944ce8811b92e0d4df114f660567e3d1522e83051e0dce222f92af8085e93e876ad00614c45e2658e56fb7137343526a93c4066450d8fd7d41b00075d6b9293",
+      "containersize": "632",
+      "depends": [
+        "amsfonts",
+        "bibtex",
+        "cm",
+        "colorprofiles",
+        "dvipdfmx",
+        "dvips",
+        "ec",
+        "enctex",
+        "etex",
+        "etex-pkg",
+        "extractbb",
+        "glyphlist",
+        "graphics-def",
+        "hyph-utf8",
+        "hyphen-base",
+        "hyphenex",
+        "ifplatform",
+        "iftex",
+        "knuth-lib",
+        "knuth-local",
+        "kpathsea",
+        "lua-alt-getopt",
+        "luahbtex",
+        "luatex",
+        "makeindex",
+        "metafont",
+        "mflogo",
+        "mfware",
+        "modes",
+        "pdftex",
+        "plain",
+        "tex",
+        "tex-ini-files",
+        "texlive-common",
+        "texlive-en",
+        "texlive-msg-translations",
+        "texlive-scripts",
+        "texlive.infra",
+        "tlshell",
+        "unicode-data",
+        "xdvi"
+      ],
+      "name": "collection-basic",
+      "revision": "72890"
+    },
+    {
+      "archive": "archive/collection-latex.r80953.tar.xz",
+      "containerchecksum": "9d918e0f44ed8f8c9eff9981bbb8cfe566981e124adc9354da47f208e23c74222c80fdef9900de8514e023f1082db10633f04a5f007ab57ed2bcfca0ac8f864b",
+      "containersize": "736",
+      "depends": [
+        "ae",
+        "amscls",
+        "amsmath",
+        "atbegshi",
+        "atveryend",
+        "auxhook",
+        "babel",
+        "babel-english",
+        "babelbib",
+        "backref",
+        "bigintcalc",
+        "bitset",
+        "bookmark",
+        "carlisle",
+        "collection-basic",
+        "colortbl",
+        "epstopdf-pkg",
+        "etexcmds",
+        "etoolbox",
+        "fancyhdr",
+        "firstaid",
+        "fix2col",
+        "geometry",
+        "gettitlestring",
+        "graphics",
+        "graphics-cfg",
+        "grfext",
+        "hopatch",
+        "hycolor",
+        "hypcap",
+        "hyperref",
+        "intcalc",
+        "kvdefinekeys",
+        "kvoptions",
+        "kvsetkeys",
+        "l3kernel",
+        "l3packages",
+        "latex",
+        "latex-bin",
+        "latex-fonts",
+        "latex-lab",
+        "latexconfig",
+        "letltxmacro",
+        "ltxcmds",
+        "ltxmisc",
+        "lua-uni-algos",
+        "mfnfss",
+        "mptopdf",
+        "nameref",
+        "natbib",
+        "oberdiek",
+        "pagesel",
+        "pdfescape",
+        "pdfmanagement",
+        "pdftexcmds",
+        "pslatex",
+        "psnfss",
+        "pspicture",
+        "refcount",
+        "rerunfilecheck",
+        "stringenc",
+        "tagpdf",
+        "tools",
+        "uniquecounter",
+        "url"
+      ],
+      "name": "collection-latex",
+      "revision": "80953"
+    },
+    {
+      "archive": "archive/collection-wintools.r65952.tar.xz",
+      "containerchecksum": "8af5c376990a7ed062588a0eb8695455936a92376b94f157d75a22f976f62017999aee8aeb692a07f98a64f05ac98bf4aba79c5f75688c54ad2196807471dc1b",
+      "containersize": "388",
+      "depends": [
+        "dviout.windows",
+        "wintools.windows"
+      ],
+      "name": "collection-wintools",
+      "revision": "65952"
+    },
+    {
+      "archive": "archive/colorprofiles.r49086.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "49be492e62fcd615b08bb6a32767cac54a9535ab859d2a27d1c84788d4e168df2a10133e5408ab1bd3a802ffa8465a61c4144cd9cbafc6fa98f995cb7af89381",
+      "containersize": "87972",
+      "depends": [],
+      "name": "colorprofiles",
+      "revision": "49086"
+    },
+    {
+      "archive": "archive/colortbl.r79618.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "f149830c0fe4fb4612aba7ade37c970565386f91063370a85daf1a5c765d614fd4b0b7733dd1064e47b8d94a2c41bf9d2fb868d1c730b26380954e65e698eb7b",
+      "containersize": "3876",
+      "depends": [],
+      "name": "colortbl",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/comment.r77682.tar.xz",
+      "catalogue-license": "gpl2",
+      "containerchecksum": "63eea2876f5e72d34279a9d3e09b8fedf497886425b6cd45520366a6e2d488fda2a058c0aff294ca504dcd1d6b859d15dd16fd300acc25221ea0094f3f5d97a4",
+      "containersize": "4112",
+      "depends": [],
+      "name": "comment",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/ctablestack.r78101.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "0822dee6bf8268f06a67e411ab0718181f132747a6bb700cdc1141e1f620bd733ee545687007881f7ef6294fc297a81272bfbd2561fa271a445fbe414321ea6c",
+      "containersize": "1112",
+      "depends": [],
+      "name": "ctablestack",
+      "revision": "78101"
+    },
+    {
+      "archive": "archive/ctex.r81397.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "68676c6234ecaa7f929e5a2c3fb1b47a7e41f3ceb78418be85d6b50b6594d4947c4d71a552182aad3585d9de21e75f539294ea5173031d023a37c0588f59293c",
+      "containersize": "138692",
+      "depends": [
+        "adobemapping",
+        "atbegshi",
+        "beamer",
+        "chinese-jfm",
+        "cjk",
+        "cjkpunct",
+        "ec",
+        "epstopdf-pkg",
+        "etoolbox",
+        "everyhook",
+        "fontspec",
+        "iftex",
+        "infwarerr",
+        "kvoptions",
+        "kvsetkeys",
+        "latex-bin",
+        "ltxcmds",
+        "luatexja",
+        "mptopdf",
+        "pdftexcmds",
+        "platex-tools",
+        "svn-prov",
+        "tipa",
+        "tools",
+        "ttfutils",
+        "ulem",
+        "uplatex",
+        "xcjk2uni",
+        "xecjk",
+        "xetex",
+        "xkeyval",
+        "xpinyin",
+        "xunicode",
+        "zhmetrics",
+        "zhmetrics-uptex",
+        "zhnumber"
+      ],
+      "name": "ctex",
+      "revision": "81397"
+    },
+    {
+      "archive": "archive/dehyph.r48599.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "2dc4ee5b4389549c032f3a4d87740ab3c5e296a1ef109a6b673656a82ca4c317ca774f39f61417568b8ccbeac787c4058184fc893d53799bbf0b042ba5aca9a2",
+      "containersize": "46556",
+      "depends": [],
+      "name": "dehyph",
+      "revision": "48599"
+    },
+    {
+      "archive": "archive/dviout.windows.r66655.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "752df22945401ff4c6960e399accd84c418ccc7466b23d8e98613d0f1ac2384aec97e3d568b5ac629a7b1ce1ff842527acab710bb9f92e0be20691a7783bcc9e",
+      "containersize": "2735736",
+      "depends": [],
+      "name": "dviout.windows",
+      "revision": "66655"
+    },
+    {
+      "archive": "archive/dvipdfmx.r78409.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "96bed8d72f0f5cb4332aa8c5a8c1217e9fb0deb175b241323045986566b3a1135790d8321226ac0b65274bfb18b28e136c6959b466e0dd79fbdd440d2e5b7ed2",
+      "containersize": "27224",
+      "depends": [
+        "dvipdfmx.windows",
+        "extractbb",
+        "glyphlist",
+        "texlive-scripts-extra"
+      ],
+      "name": "dvipdfmx",
+      "revision": "78409"
+    },
+    {
+      "archive": "archive/dvipdfmx.windows.r78413.tar.xz",
+      "containerchecksum": "07885b62cc03a8c40a96d09b8d5b07ac8bbc21bacc32a0d3888972b0f59d6a25c8636bcf427bdbd9ef85b5cd6ae6c4a91c59b4aa52e1137f3362a4521cc07674",
+      "containersize": "353448",
+      "depends": [],
+      "name": "dvipdfmx.windows",
+      "revision": "78413"
+    },
+    {
+      "archive": "archive/dvips.r77830.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "609a450ea68e4444c6a893747dc03a64c718cdc91d5c79787a973474c4d8a015db346f0b8a5ea39108e3e0ee0b310719363b73c55001f4d18ab4107e8aee5af1",
+      "containersize": "58076",
+      "depends": [
+        "dvips.windows"
+      ],
+      "name": "dvips",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/dvips.windows.r77973.tar.xz",
+      "containerchecksum": "20a0b618792c89c30c196fb23e88699bd2cfb1654fb999e125653814b4bd812f0a8b880ed3b013db3c7e7243b6eeaa5c801cb3c129006436e3b24dae718aa431",
+      "containersize": "110136",
+      "depends": [],
+      "name": "dvips.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/ec.r25033.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "a967804b42bcc11e766d5b74de28c54d167625d2b108a34bc5e49351533ddcfe3334e4a7a34966f8d159bbde6a80f84b4d216553ce03fbcfb7a4b6267574538f",
+      "containersize": "263716",
+      "depends": [],
+      "name": "ec",
+      "revision": "25033"
+    },
+    {
+      "archive": "archive/elsarticle.r77318.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "5c72d0378ef50fbb651b68f5eabee926f73b9ad7ab2a60edb1c2462c7ddbe74bcaa421314b84ead64988a45da0c4d006f4411bb25913a883d4f91961eea1fe2e",
+      "containersize": "18976",
+      "depends": [],
+      "name": "elsarticle",
+      "revision": "77318"
+    },
+    {
+      "archive": "archive/enctex.r34957.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "e6dc0988bd10dcefd63db2a57999637b63187d8a234c46dcb148e9dfe8388800e61237d7b58d271b735d2658d40c1f81016b5018e239d556fb9615d35b4129a0",
+      "containersize": "23748",
+      "depends": [],
+      "name": "enctex",
+      "revision": "34957"
+    },
+    {
+      "archive": "archive/endfloat.r77682.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "f266fd3a87b58e2e8f978ab766e15d58f5fd6c31fd5ae51f8839964c43d1862fbcc01754997771e019499f542bbd19864dcc35f7041e4b085e01bd7a316b13b6",
+      "containersize": "5092",
+      "depends": [],
+      "name": "endfloat",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/environ.r79618.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "3205affa1fa7c1295488fbd81ced85dfda5f8d0e06566111a7c1001493b8e3ecf68c8ae7a98fcdb4b634af4444a220505751e21c6c595efa972e322158d8ffdd",
+      "containersize": "1896",
+      "depends": [
+        "trimspaces"
+      ],
+      "name": "environ",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/epstopdf.r71782.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "323b20d556be6e076303045a1484190c08deac0da6a9d31a0a4f24ec96da2f0fd159260b3a5e456500ee15727fff19d1dbc7e8c893adf88571f5ecf656d5afbd",
+      "containersize": "14936",
+      "depends": [
+        "epstopdf.windows"
+      ],
+      "name": "epstopdf",
+      "revision": "71782"
+    },
+    {
+      "archive": "archive/epstopdf-pkg.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "4a5121f3bc7e268b4e3201c2d441052cbc595b372bb49401844d313d24014e0021bef983b2ad1051cbc3ff165c93de0b8160548281e89e67a4abc3a8da5e12ee",
+      "containersize": "4212",
+      "depends": [
+        "epstopdf"
+      ],
+      "name": "epstopdf-pkg",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/epstopdf.windows.r65891.tar.xz",
+      "containerchecksum": "bb21ec7803b89f878e4d334b8dc66d437064d381025a095818a3727f16ef9269147777695eeec12f1f7edd9b57aeea7dc6217636f2d077a5b5d38d900b8cbfb6",
+      "containersize": "2356",
+      "depends": [],
+      "name": "epstopdf.windows",
+      "revision": "65891"
+    },
+    {
+      "archive": "archive/etex.r77830.tar.xz",
+      "catalogue-license": "knuth",
+      "containerchecksum": "70b4b5bbdc2b554ca8eb69dc0607e535cc8c068e793592c13ddab4b90caee504856b66c59f6a6e3f9aa83175829e74e136f16cc59e534020068d760cbd5394e4",
+      "containersize": "11568",
+      "depends": [],
+      "name": "etex",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/etex-pkg.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "b868b5c542eee6d5b0b61a1dbcd308d0be6a2cc4d766193cee10315babb65d374e5455b5939c2a1958bb6f521fa8a3d1fc56b7df1d6dfef1ff88b2f01f6632ad",
+      "containersize": "6040",
+      "depends": [],
+      "name": "etex-pkg",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/etexcmds.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "5d9d3fc05a3e097f4cf6bb486fde026e94d539fe3e7c3939468ab00127ce781308a12ab1bf58ffcac6dabe720e2f7176954baa46095b424b3c5b685a64a6ec33",
+      "containersize": "2476",
+      "depends": [],
+      "name": "etexcmds",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/etoolbox.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "0de30a7f0329add368a764d28d5be57b23a5c552e80472d48b5e0c78be6c13c6e032bd09620ad2690198f88dbfcaa723dd22bdbf3054da1b63a8e115f7a45ecb",
+      "containersize": "8780",
+      "depends": [],
+      "name": "etoolbox",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/euenc.r19795.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "f5968e42b36d9c3ab7ae17d156283f8fc09f0c725dd1037cae3b232f94af11a8ee84507efd87cab901bdc8a34f0f72d831a078de205e9beec81c574bb65f79fb",
+      "containersize": "3272",
+      "depends": [],
+      "name": "euenc",
+      "revision": "19795"
+    },
+    {
+      "archive": "archive/everyhook.r35675.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "56547973d184de21ff5d6d3eaf1baf9b8cdbcf93307c31fbbcf658350ef0d441509ce359266ea6f962ef9b40b1680b47e4c14a822aa043ab8174ab0610df1665",
+      "containersize": "2080",
+      "depends": [],
+      "name": "everyhook",
+      "revision": "35675"
+    },
+    {
+      "archive": "archive/everyshi.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "2579905d347524dd2cecda3fe9cc2114bce98785d973d4bf906041f8b768782610d18526992f325761212cdb6d6ec6e3cc5319a6ff77a0199dea7feb9f8aa412",
+      "containersize": "2012",
+      "depends": [],
+      "name": "everyshi",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/extractbb.r77855.tar.xz",
+      "catalogue-license": "other-free cc-by-sa-4",
+      "containerchecksum": "64e7435b0e1b8baa7ddfb6a350c1757af7a0c8ee57708c855856f628eadf6784cfd2550bc652c08b7be3318a5cf36a937242b423b98f5393429c3325e9d24f7c",
+      "containersize": "5972",
+      "depends": [
+        "extractbb.windows"
+      ],
+      "name": "extractbb",
+      "revision": "77855"
+    },
+    {
+      "archive": "archive/extractbb.windows.r77872.tar.xz",
+      "containerchecksum": "7d2bf4542a5f7055b940a9ae88d586dfe060ca12e268f1506e53c14d5c9aee8135060739bf3dbf669f2139f3cdb0bc34de6789565f803b679727c3a96b10939a",
+      "containersize": "2544",
+      "depends": [],
+      "name": "extractbb.windows",
+      "revision": "77872"
+    },
+    {
+      "archive": "archive/fancyhdr.r78348.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "2c27b7438d234a18f0128c52d43dce97dbba730db21f03ac61a33340cb2d2bdddd0447407920b51bfa3b3fc935048024ee0b7094fd184b079bb6ea38d76a0c70",
+      "containersize": "8404",
+      "depends": [],
+      "name": "fancyhdr",
+      "revision": "78348"
+    },
+    {
+      "archive": "archive/fandol.r81295.tar.xz",
+      "catalogue-license": "gpl3+fe",
+      "containerchecksum": "400285c3593be1d280167d53a42e5d0cce24413943debfffc352b14757e4ec885a3ef10ab76c80f810f90a390b3753334a94cd8616bc9f0dc653d4e48dd23e28",
+      "containersize": "21574196",
+      "depends": [],
+      "name": "fandol",
+      "revision": "81295"
+    },
+    {
+      "archive": "archive/figureversions.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "97a437fd86b22228afa9659e8b6bb47cc9a8d1a3f1bec02131dd1aa934bd48304b6f1b090518df0ede59aa39b3a2d34d01cd7955815afaceb1e0de71fa9a8dd8",
+      "containersize": "3332",
+      "depends": [],
+      "name": "figureversions",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/filehook.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "d1b88946c3c719dc65cb59b9f3a1add441aa033b05a446cdb05df42d6525e60ac45c8a09698259126b018819460e5c414d187a0d709da4b123b22fce0a8598a0",
+      "containersize": "4956",
+      "depends": [],
+      "name": "filehook",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/firstaid.r80868.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "b727c91002b5fc3c458f7594a18ed8ccea9bdf5b1096205795484f3353a180942858d4bd465d7799811b8dacc248fcdb225e7f25eca20ef4694efd13e7f9eb33",
+      "containersize": "5624",
+      "depends": [],
+      "name": "firstaid",
+      "revision": "80868"
+    },
+    {
+      "archive": "archive/fix2col.r78931.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "7911c81a930743881019d3816864eb5ba7d0eab742eed7f57bc45a597292f698eebf2cbd6e600ae14f58c8a4c4e730249d8ab2cefd79c7c5a115a58bb01be635",
+      "containersize": "2668",
+      "depends": [],
+      "name": "fix2col",
+      "revision": "78931"
+    },
+    {
+      "archive": "archive/float.r79618.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "6dcc29a7a08c5f6cd0bb7235e3cd59688283909018e516074931d0c2761f9d6e29dfbddb9c97a6a95f3ab08e9dac6338e7a02d152b05be53c5b0de025eebb4e3",
+      "containersize": "2708",
+      "depends": [],
+      "name": "float",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/fontaxes.r80942.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "711914d142bc50c04cdb35294c8ba3d3802a337b436d97a6ab924a1e6b7e027d5307396320668b37e77df0491f0ab806326a1524d5c3c83ee8c0d0dc1eb356fb",
+      "containersize": "4104",
+      "depends": [
+        "figureversions"
+      ],
+      "name": "fontaxes",
+      "revision": "80942"
+    },
+    {
+      "archive": "archive/fonts-tlwg.r79529.tar.xz",
+      "catalogue-license": "gpl2+ lppl1.3 other-free",
+      "containerchecksum": "c8586fad30d340f19e013b542fb924e5346ed608bac655e2313e1172a10547455b17ec43982fcd20adc7e1b01cd1895ec80801c5a4e278cfc30fe2e6b21745fb",
+      "containersize": "5049712",
+      "depends": [],
+      "name": "fonts-tlwg",
+      "revision": "79529"
+    },
+    {
+      "archive": "archive/fontspec.r79934.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "e3841905e4babb74d2cdb74653cdc424b0ce353c3f9f9f17426654e539445cb763865a7a341dab21966bd3a17cfbfb4ca237f1257882d2901610c88e15e1deeb",
+      "containersize": "27432",
+      "depends": [
+        "euenc",
+        "iftex",
+        "l3kernel",
+        "l3packages",
+        "lm",
+        "xunicode"
+      ],
+      "name": "fontspec",
+      "revision": "79934"
+    },
+    {
+      "archive": "archive/fp.r79618.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "9399d3696aa91604c3cd80f6140d4670fbfb3b1ceddf2b340513ff1b28f220be06faf03a3e852bc4160b4dcaac24afd2ed3e3377b04b9779c21215811ca7bad2",
+      "containersize": "19240",
+      "depends": [],
+      "name": "fp",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/garuda-c90.r60832.tar.xz",
+      "containerchecksum": "a806538598cae0365968ab20936631a052dc65f9f6056c39197f7b1c7a5aad717a7a8b72ed2a1af347f8ce91f27d7dcd74b758db8f01fc7810a8d658990bcc28",
+      "containersize": "3416",
+      "depends": [
+        "fonts-tlwg"
+      ],
+      "name": "garuda-c90",
+      "revision": "60832"
+    },
+    {
+      "archive": "archive/geometry.r81301.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "7d9738c04dd01584744ef3c66849bdeb857202bfccde3571d11a5c313262823acafdc7d144d3d7a8b2de492def6f4ff7ec9aa8957322849651d3e4f135d19c8a",
+      "containersize": "9168",
+      "depends": [
+        "graphics",
+        "iftex"
+      ],
+      "name": "geometry",
+      "revision": "81301"
+    },
+    {
+      "archive": "archive/gettitlestring.r81207.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "d74d33f5e21dfaa8c5445b6b49c7039da05298cfde8b3e66ec56f423d17aeee1cd8f3b266670331c9c5169848d3e28ac8b26d46e391923aa6b0b7f64de417afa",
+      "containersize": "2820",
+      "depends": [],
+      "name": "gettitlestring",
+      "revision": "81207"
+    },
+    {
+      "archive": "archive/glyphlist.r54074.tar.xz",
+      "containerchecksum": "c050808623d162ffbfba8742c9aee6c92555717eb3ed0a0cfb0e3cd6696c4f6d940aa494582011e6d0becc3c5572ddccac2598ac8d521b58a323768272f9125a",
+      "containersize": "24764",
+      "depends": [],
+      "name": "glyphlist",
+      "revision": "54074"
+    },
+    {
+      "archive": "archive/graphics.r80868.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "53c99e66f919de66df458f221f1e571c4cdd364dc8d9080affad641c1533cccaba05de924981b371a3436ca0bcc440db24cb65ae8cbadfc9c71280db94ca9d45",
+      "containersize": "16052",
+      "depends": [
+        "epstopdf-pkg",
+        "graphics-cfg",
+        "graphics-def"
+      ],
+      "name": "graphics",
+      "revision": "80868"
+    },
+    {
+      "archive": "archive/graphics-cfg.r41448.tar.xz",
+      "catalogue-license": "pd",
+      "containerchecksum": "e1015d360b56f63f1b9790daf16e2101e6af995bd1e45288ea604ae94e20196cab22e7e54d318aa79fa386123032a928be70a57154d409321e04f03ecf97ab75",
+      "containersize": "1160",
+      "depends": [],
+      "name": "graphics-cfg",
+      "revision": "41448"
+    },
+    {
+      "archive": "archive/graphics-def.r76719.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "5fedc5bd4ac2313c920b23addb5753f6f90ec5def0b9f7e8fa6b31248c01a5246331f0d266d367d806931f61e824925099d9bf61f805f81c21385007f7f832b3",
+      "containersize": "10992",
+      "depends": [],
+      "name": "graphics-def",
+      "revision": "76719"
+    },
+    {
+      "archive": "archive/grfext.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "af508fefd126606889f40d0cfeb7dc0aa7558acc2b4903717b557c7c507dfac52a12f7bdd6c1936a277b2ab6630a3b2edfe1e83ca33bd2c73f4667936a2f4905",
+      "containersize": "2344",
+      "depends": [],
+      "name": "grfext",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/grffile.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "435eb11a51036ed75106772f770dec2b27fd79f1576ce9f5ca34b67e9c3ca3a0da75ac06d855e1766ea25445c33312b0b9bfc9bbff47d7a0fef4abcde01373f4",
+      "containersize": "3876",
+      "depends": [],
+      "name": "grffile",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/hopatch.r81103.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "32b82321d0ba393c30b19a78be197d0fb20d63a7728d8ce1f6f04b0582020f93e003b853eb29448def95fe74a5c69240245ee18c02dc700472519c90f1a0583e",
+      "containersize": "2208",
+      "depends": [],
+      "name": "hopatch",
+      "revision": "81103"
+    },
+    {
+      "archive": "archive/hycolor.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "2da57e41723e7db7d610425d59eb290a1e20b6bcb0052fda9694fcd082f85d7d27e25f076932c1082ab608a7a6dcf2746cbc3fbfe51a0790b06298efdd48a6be",
+      "containersize": "4064",
+      "depends": [],
+      "name": "hycolor",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/hypcap.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "29e2c9e531a5b6bb11c73c65091045f16a8ed4dd4f0083ab970878a0c95e7d6e1f6f7ff28a0f6df1f0fbb74cc0bdb33132e11928ef7fbd68e5c9ad19df5232e5",
+      "containersize": "2048",
+      "depends": [],
+      "name": "hypcap",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/hyperref.r81394.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "cdbc1ab4f7427f93a6e9fdce5db0b99c270c6c7ba0d0d60b511652a2e1488bc14c76bb1e3fe11015932f9b35976f81a0aa10c4a102c03235d629b365723f5643",
+      "containersize": "84752",
+      "depends": [
+        "atbegshi",
+        "auxhook",
+        "bitset",
+        "bookmark",
+        "etexcmds",
+        "gettitlestring",
+        "hycolor",
+        "iftex",
+        "infwarerr",
+        "intcalc",
+        "kvdefinekeys",
+        "kvoptions",
+        "kvsetkeys",
+        "letltxmacro",
+        "ltxcmds",
+        "nameref",
+        "pdfescape",
+        "pdftexcmds",
+        "refcount",
+        "rerunfilecheck",
+        "stringenc",
+        "url",
+        "zapfding"
+      ],
+      "name": "hyperref",
+      "revision": "81394"
+    },
+    {
+      "archive": "archive/hyperxmp.r78281.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "b38b9eae169c7e64b7d0a24f2bc932e7cea89d716a0130460dd095bf34116a1068056673993fc0cf901159ff4d6f8b5b68d3390f6ebf7e273bd4f4cf0f20fe3b",
+      "containersize": "15232",
+      "depends": [
+        "hyperxmp.windows",
+        "ifmtarg",
+        "oberdiek"
+      ],
+      "name": "hyperxmp",
+      "revision": "78281"
+    },
+    {
+      "archive": "archive/hyperxmp.windows.r65891.tar.xz",
+      "containerchecksum": "b3cbe1f68906ffd7fab810b138ec473d76f42c4f1efe74bcd84791bda4ae2ebf8764dc9c431d87ac61e3ea966815d2c98646d7e796c90c06d8eb96e3fed9b4c5",
+      "containersize": "2320",
+      "depends": [],
+      "name": "hyperxmp.windows",
+      "revision": "65891"
+    },
+    {
+      "archive": "archive/hyph-utf8.r79618.tar.xz",
+      "catalogue-license": "mit",
+      "containerchecksum": "8474e12b06d1f0c4cf10932d0d85510de8953b82196eba930fcffbfb28e259a5591186260b3aa85c40185445d73babb7e9d553c21a0bd8cfd99c3eeecc1af927",
+      "containersize": "16008",
+      "depends": [],
+      "name": "hyph-utf8",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/hyphen-base.r78076.tar.xz",
+      "containerchecksum": "dc110200707c395dd61dcf30ed32b8eb4dd648fbb98eaa897e473ff683fe79af05464028a4b0a4685c9c17ebf61f19c592825f2a778d512ad68e1a57925a033f",
+      "containersize": "22644",
+      "depends": [],
+      "name": "hyphen-base",
+      "revision": "78076"
+    },
+    {
+      "archive": "archive/hyphen-english.r78069.tar.xz",
+      "containerchecksum": "574aba29d055953ebb4bbaa63fcb88afa0375a9bb7c7cfd06340e8a9641f7f3b347a0564dd235c6bb2fb5258fef2f9edbb696df37f5d88a218d642982f2f6f5e",
+      "containersize": "41348",
+      "depends": [
+        "hyph-utf8",
+        "hyphen-base"
+      ],
+      "name": "hyphen-english",
+      "revision": "78069"
+    },
+    {
+      "archive": "archive/hyphenex.r57387.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "77ad574e0786d7cd8e7d731fa7666a6a531b29a914759ecbb9b5d6e5f62e9ec9027aae7e3b9ffd62bd918bb0354c41e865779b044381bc1b7256528eddb34754",
+      "containersize": "8700",
+      "depends": [],
+      "name": "hyphenex",
+      "revision": "57387"
+    },
+    {
+      "archive": "archive/ieeetran.r79618.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "7712cc4a26fe8b018002d3dae381c05220eeb9fb655839188c6d940cb65ff8a489aac67ba411fdd219037465f2ee7f8e2296902cc8f3ecb47e84445dfce87b4f",
+      "containersize": "89368",
+      "depends": [],
+      "name": "ieeetran",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/ifmtarg.r81064.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "f83b8fca429c4fae823ba16a9410d81537db1ddd3e5e1ee2ff583048fe9e0e7cf1e069132482ebda86615b565244133409ce864d56473e1fbd052a2e8b98ddd0",
+      "containersize": "712",
+      "depends": [],
+      "name": "ifmtarg",
+      "revision": "81064"
+    },
+    {
+      "archive": "archive/ifplatform.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "b62aafbcc01a338ddaac050c2806042203fbffec82def3cfa15587b9b254915b8718f085dde74e88dffc9e5b2e94ed17d9c06a82f8fc03382cd9ae66422e4a89",
+      "containersize": "2008",
+      "depends": [],
+      "name": "ifplatform",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/iftex.r81180.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "5c64a42ca687120e5e5d8f0260ada903e60a79d5ca443ea8e7137c5953137a46421ab1f3d198ceb3103c6f9e59219e6d837adba2ac64c6e63efe7a4eb1d594f4",
+      "containersize": "3276",
+      "depends": [],
+      "name": "iftex",
+      "revision": "81180"
+    },
+    {
+      "archive": "archive/inconsolata.r79618.tar.xz",
+      "catalogue-license": "ofl apache2 lppl1.3",
+      "containerchecksum": "a502ec67e7a1f45a3326cd57d2fef68b642a167810e797c80c4e708bec96f481c80d79a5ab6e767f63abe68c79c267a7dbc78514decb2ed4f9735d47d43065a6",
+      "containersize": "299552",
+      "depends": [],
+      "name": "inconsolata",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/infwarerr.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "646b6a43b4fe964192bcfe0b0af7149bcfdefbb1bd6f44806176c07e41fb3be17a6227329745e195649342a371f4044505c829f2075d5efb232ea93e5d535fa2",
+      "containersize": "2672",
+      "depends": [],
+      "name": "infwarerr",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/intcalc.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "94515d10212baead746e1fa1b39baca6146bf42eea09579a5b6c06a3649b08cc37a4dd0f9f4d2e4d1644e04ceaabdee0d26cc6c317e20450c06ddecd0e988bdb",
+      "containersize": "5464",
+      "depends": [],
+      "name": "intcalc",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/knuth-lib.r57963.tar.xz",
+      "catalogue-license": "knuth",
+      "containerchecksum": "47d50b1966dc5a3adf4921c297d9ed5917035e917098154fc08d1c72ebd0ba70ebfa41735c7ae52c5087d62242bcfa9b0b49914c6da4f392e2d4c56a6d72807d",
+      "containersize": "30508",
+      "depends": [],
+      "name": "knuth-lib",
+      "revision": "57963"
+    },
+    {
+      "archive": "archive/knuth-local.r57963.tar.xz",
+      "catalogue-license": "pd",
+      "containerchecksum": "91962f359e8b2f668130a6511e7fafad26a0c4c14a46f715172aa28723f743e08c50be666cadafd7a591f2283daec4fdd45039afc714115077667b66e67cedb5",
+      "containersize": "23156",
+      "depends": [],
+      "name": "knuth-local",
+      "revision": "57963"
+    },
+    {
+      "archive": "archive/koma-script.r80700.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "cbe01be931e22bf626d370d7f219b59caaae4b0b3ed2e462df8e5a8ff5135eb1304405c45b0103a49048c990193efaf000f3eb94a2e9f803b9bfed92768fa479",
+      "containersize": "6709580",
+      "depends": [
+        "etoolbox",
+        "xpatch"
+      ],
+      "name": "koma-script",
+      "revision": "80700"
+    },
+    {
+      "archive": "archive/kpathsea.r79498.tar.xz",
+      "catalogue-license": "lgpl2.1",
+      "containerchecksum": "46db6b1d08a53e057d95b7f4484b53a78f974ad7f4f35ecfd033add5dbfda987dfe6e00cc99a5866f87a8cb3611d0824d8a465a58d04b429b3e3ecd3f2ebded6",
+      "containersize": "33684",
+      "depends": [
+        "kpathsea.windows"
+      ],
+      "name": "kpathsea",
+      "revision": "79498"
+    },
+    {
+      "archive": "archive/kpathsea.windows.r77973.tar.xz",
+      "containerchecksum": "5fbd94efe5f18ee6e4cf27447105563d9b4d9c9fe580ca881fedc3490f02efe85f35108a1097f927bcff0d9af3641432bfbd0e83d87903cb60ff86fceb7447b8",
+      "containersize": "518904",
+      "depends": [],
+      "name": "kpathsea.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/kvdefinekeys.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "31c04dd6f185fdc807b4dc1901a04bdbba306ad4af95669ace38f9809bc15da5e60725993d16af60612797d5f74f1a09c40003a167293756abd4dffdb9afa1d7",
+      "containersize": "2116",
+      "depends": [],
+      "name": "kvdefinekeys",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/kvoptions.r81194.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "6d62817dd3fde31212a589cadf6009bc5001e1ecb840f801a62ce0ae4a794be17823e51e1ac64797eeeb1ffdf1df6452c6d727363eb77f0d5a2deb2d8a8b1059",
+      "containersize": "7212",
+      "depends": [],
+      "name": "kvoptions",
+      "revision": "81194"
+    },
+    {
+      "archive": "archive/kvsetkeys.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "2ed2a56d262ef1d14ad7de4ce580aa3dc12fa0d9358fabe56e1346617e7c8bd86aaa6e04d6101b3bf7515fbd7b4b48f0b8767f14f70db67c1c058c3af90ecfb1",
+      "containersize": "3592",
+      "depends": [],
+      "name": "kvsetkeys",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/l3kernel.r81376.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "cf5ec9fb961a535ac206c72b2b4453e24f3ddf894738065ee4512238240e2208762f22e106959463fcb6f57f2710881e06fcfd9408063a131048fb0cdb0950c6",
+      "containersize": "208300",
+      "depends": [
+        "lua-uni-algos"
+      ],
+      "name": "l3kernel",
+      "revision": "81376"
+    },
+    {
+      "archive": "archive/l3kernel-dev.r81396.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "ced7a8719d85f79c501abb1ccc2fb72e28105f0673520da1a040d6802104e1495b17315c32e6dfae6d021fc72655ba21183943dd18bdb72258d758238d2cc55c",
+      "containersize": "207100",
+      "depends": [
+        "lua-uni-algos"
+      ],
+      "name": "l3kernel-dev",
+      "revision": "81396"
+    },
+    {
+      "archive": "archive/l3packages.r76637.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "47a7365cb7d3c00ccc6a88917d7500d45cc5c1eb5faa6a6ea9b263dfe43426284fa6f2091a7f20b6a8cc82313ec8248f6137f97853c0a36049ca0f20a13cdc8c",
+      "containersize": "20448",
+      "depends": [
+        "l3kernel"
+      ],
+      "name": "l3packages",
+      "revision": "76637"
+    },
+    {
+      "archive": "archive/latex.r80868.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "325f77d78d93be245e53943808a2020ef926688527e36151f45f3c7dc7087ad251c2dd1db0096cd58f049bd5df972b2303aa92d6bb5ed396572430c02813f341",
+      "containersize": "266540",
+      "depends": [],
+      "name": "latex",
+      "revision": "80868"
+    },
+    {
+      "archive": "archive/latex-base-dev.r80885.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "4480abcf3a6be5847becfc07fe1a2ed1603507535feec6cc01781e07a5278e51d9f16eadd4e8923b7761fdaf1c4417411fcd86f963c92cbc25b3a0519d8c51be",
+      "containersize": "266076",
+      "depends": [],
+      "name": "latex-base-dev",
+      "revision": "80885"
+    },
+    {
+      "archive": "archive/latex-bin.r80015.tar.xz",
+      "containerchecksum": "57ed9a48fb17ccb9bdf2edbe533aca8863cf8cf934714df0c5554f591aa3f8d4eadaff14df7ccb6210372d9268623fe52022ab6dab3056ebbffdf6e73768e87c",
+      "containersize": "604",
+      "depends": [
+        "amsmath",
+        "babel",
+        "cm",
+        "dehyph",
+        "firstaid",
+        "graphics",
+        "hyph-utf8",
+        "hyphen-base",
+        "knuth-lib",
+        "l3kernel",
+        "latex",
+        "latex-bin.windows",
+        "latex-fonts",
+        "latexconfig",
+        "lm",
+        "lua-uni-algos",
+        "luahbtex",
+        "luaotfload",
+        "luatex",
+        "pdftex",
+        "tex-ini-files",
+        "tools",
+        "unicode-data"
+      ],
+      "name": "latex-bin",
+      "revision": "80015"
+    },
+    {
+      "archive": "archive/latex-bin.windows.r75604.tar.xz",
+      "containerchecksum": "95a6eb9e4753e39f6d0c08d7c24b3f4c4da56a0a4466b701010edf1841e2a3e5fb483c63402381d285b007b1ccb5682c81fc41c1b1e3dd4fbd7a2be2aa1eae65",
+      "containersize": "3192",
+      "depends": [],
+      "name": "latex-bin.windows",
+      "revision": "75604"
+    },
+    {
+      "archive": "archive/latex-firstaid-dev.r80885.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "3d39e659a99e6e1b2b1ee7ec4357b7db9ca017d9f91a3341312e5f1a8bc50d12c91b5d51d6bf80814e1798ade35aee781d9f5e635074b00b564b36f6599f2ec3",
+      "containersize": "5584",
+      "depends": [],
+      "name": "latex-firstaid-dev",
+      "revision": "80885"
+    },
+    {
+      "archive": "archive/latex-fonts.r79618.tar.xz",
+      "catalogue-license": "lppl1.2",
+      "containerchecksum": "64915845acf0218c69802c9602ceb126412cc02cf856f430dd89e915536c318c61f53801db8a888b2eb1d03ef252eb3cd2563612f4ee26891ff261737ceabd1e",
+      "containersize": "17956",
+      "depends": [],
+      "name": "latex-fonts",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/latex-lab.r80868.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "b99bacbe843f247e67aafea06bc55585bc70a2679cce70dabb79177e38caac7910556488b65c511be7be9907d042b614d02d40e66fac040fc410449108b2c7a8",
+      "containersize": "75580",
+      "depends": [
+        "luamml",
+        "pdfmanagement"
+      ],
+      "name": "latex-lab",
+      "revision": "80868"
+    },
+    {
+      "archive": "archive/latexconfig.r68923.tar.xz",
+      "containerchecksum": "22e233cad5742691da573249b3f9cd4ea0c6ccf4e31a757837d710ca863e0cccd089106e523e40fb541255f3795d963273ccdf70211f19ff3caecb30d7fefcbe",
+      "containersize": "2240",
+      "depends": [],
+      "name": "latexconfig",
+      "revision": "68923"
+    },
+    {
+      "archive": "archive/latexmk.r81297.tar.xz",
+      "catalogue-license": "gpl2",
+      "containerchecksum": "ac3b559457f7d5f5fcabf78176e492d523557a4b2877f98134c353734d6da0026cbaa4f0f63a272b0abeb3f157eb46a69911bed1f3ee655f1dc91c91e0d43e6c",
+      "containersize": "142976",
+      "depends": [
+        "latexmk.windows"
+      ],
+      "name": "latexmk",
+      "revision": "81297"
+    },
+    {
+      "archive": "archive/latexmk.windows.r65891.tar.xz",
+      "containerchecksum": "dbdcbba6c94b305ee1ffa04db6b3beaabce7c50c4dd50b57bba84e8124152ff6839730360e459433c38fe3476da793647ce5c403ff206037518d292c1b398849",
+      "containersize": "2300",
+      "depends": [],
+      "name": "latexmk.windows",
+      "revision": "65891"
+    },
+    {
+      "archive": "archive/letltxmacro.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "7deeb4f044579ea2e80886fcedf12630f889ac40ca468c3195c3008d9258ca6212e96b10f3afb2c64c7f96d84291d23f85577415897e72faa5936ef2a82be7ff",
+      "containersize": "2096",
+      "depends": [],
+      "name": "letltxmacro",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/libertine.r77682.tar.xz",
+      "catalogue-license": "gpl ofl lppl",
+      "containerchecksum": "0c0af352a20df5a278f78d1d8de37bf0bed0988f851807e0f2b167392282179290255a3820c2c4bfc9731bf127c6dad4ea9d4d2776a70e91534dc1f90d998bc9",
+      "containersize": "13846900",
+      "depends": [
+        "fontaxes",
+        "iftex",
+        "mweights",
+        "xkeyval"
+      ],
+      "name": "libertine",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/llncs.r77682.tar.xz",
+      "catalogue-license": "cc-by-4",
+      "containerchecksum": "7f4d74dc89e5bcacdb7ff15dc9df1b029f3f9c518f1820c844bb797c78cd9b6e549e56711f101257a2a0293d826e50532872da50a000906349ff062fe3a3b645",
+      "containersize": "16728",
+      "depends": [],
+      "name": "llncs",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/lm.r77682.tar.xz",
+      "catalogue-license": "gfl",
+      "containerchecksum": "c4fae36dbf06177583c2dd3431176deca7f6fc1919a2aa9d7dbef89b77f26501e7d323dbda3a72fb3c9644074f8c4aec90d0389d72d87ab4dd38efd99b757d5b",
+      "containersize": "11944800",
+      "depends": [],
+      "name": "lm",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/lm-math.r67718.tar.xz",
+      "catalogue-license": "gfl",
+      "containerchecksum": "2fad475b347824d564525de51ed5bd1cc7ab2fc27fd826a00e86ebabd7d85afce2f7a4c85d9620c9b66d14ea0c813a269a13843a0b27eb7d0ca3e294114aad26",
+      "containersize": "377796",
+      "depends": [],
+      "name": "lm-math",
+      "revision": "67718"
+    },
+    {
+      "archive": "archive/logreq.r53003.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "df61c0c6c0b8520f5ec38780d8eb69cfd5fccd21f5120e48eee71e02b004d3da4cc9cb9371a36766852e3ca09a3db86655f1a2639a49741f00134cff1246acd2",
+      "containersize": "3212",
+      "depends": [
+        "etoolbox"
+      ],
+      "name": "logreq",
+      "revision": "53003"
+    },
+    {
+      "archive": "archive/ltxcmds.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "e123a338ecffc630d5f2447e4f2fd5df05b1ee06d0a2d7630625b4528b83ae6e4972aa9417d51efbc0a41621611c5020e50d50b62d985991d22dcd08c55441d1",
+      "containersize": "4144",
+      "depends": [],
+      "name": "ltxcmds",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/ltxmisc.r75878.tar.xz",
+      "catalogue-license": "collection",
+      "containerchecksum": "a6c3d5debd34d02becaae98c7ae68d8df206307695ff01bef002b724bcd45c47a933564263b635c717109aaa663d2cb16157e4a0c4ca3552df9e076d8c3508c2",
+      "containersize": "15364",
+      "depends": [],
+      "name": "ltxmisc",
+      "revision": "75878"
+    },
+    {
+      "archive": "archive/lua-alt-getopt.r78415.tar.xz",
+      "catalogue-license": "mit",
+      "containerchecksum": "2acee2480197b0cac8cb98f27c1fa37faec6a011ca8159a554bce7c3b72b18d8c708ea63d3553f43ec35181e1da1a9b184e16c3dc7663f574fedcdfab1e9c73b",
+      "containersize": "2004",
+      "depends": [],
+      "name": "lua-alt-getopt",
+      "revision": "78415"
+    },
+    {
+      "archive": "archive/lua-uni-algos.r76195.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "50022083eb3659c994e571d9bd9c9a916b9b47e34c2776e73515afdff0361b49fac8da59c1532a578a5518c70236983be4bbb2412845a30064d421ba3c85bf66",
+      "containersize": "12332",
+      "depends": [],
+      "name": "lua-uni-algos",
+      "revision": "76195"
+    },
+    {
+      "archive": "archive/luahbtex.r77830.tar.xz",
+      "containerchecksum": "cdf786f2a582cd417901f07f2e07bc7c8d952555d3d6f9eb19499964fdb44cd26cac5f891d47e28fa5c057c02f4015a1d7ad2a062fb846ffa12f09af8711d64e",
+      "containersize": "460",
+      "depends": [
+        "cm",
+        "etex",
+        "hyph-utf8",
+        "hyphen-base",
+        "knuth-lib",
+        "luahbtex.windows",
+        "luatex",
+        "plain",
+        "tex-ini-files",
+        "unicode-data"
+      ],
+      "name": "luahbtex",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/luahbtex.windows.r78020.tar.xz",
+      "containerchecksum": "689f897a87d3f571a66ca9b14fd298816205cda27ebdf8b4766a5e0bded9ed7ec17ec723462fcd70fc283374245830b4e10ee0254485e02f2550f27cf19ad3bf",
+      "containersize": "2338188",
+      "depends": [],
+      "name": "luahbtex.windows",
+      "revision": "78020"
+    },
+    {
+      "archive": "archive/lualatex-math.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "d20188549889ac56c1f3f886f56ca787247a7e323d4d0a1664bd0a95427ef70228e3ae0fe316faacf2107f37c22fe81f7945fdaee4be9ee7613216f95bc73f1e",
+      "containersize": "3340",
+      "depends": [
+        "etoolbox",
+        "filehook"
+      ],
+      "name": "lualatex-math",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/lualibs.r78415.tar.xz",
+      "catalogue-license": "gpl2",
+      "containerchecksum": "d45648849aba192828036b33c5594c03f7071bb619b522fc5e60032824e4edeaadde5d1abda460d0c09acff2cfd63b4e30c1b1b9139369b4b18d8f62b4e0c410",
+      "containersize": "133324",
+      "depends": [],
+      "name": "lualibs",
+      "revision": "78415"
+    },
+    {
+      "archive": "archive/luamml.r80875.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "fd8778d41be583e21c34906f5e4defdaddbedeae947b7c12b0bae3e5ad9220e095015f29cb66b34f8c971967c81a8e4a302a00b5255caa8e77a866578cba0cac",
+      "containersize": "25728",
+      "depends": [],
+      "name": "luamml",
+      "revision": "80875"
+    },
+    {
+      "archive": "archive/luaotfload.r74324.tar.xz",
+      "catalogue-license": "gpl2",
+      "containerchecksum": "4300e5f4b3fe37babb12cc36cc5a130c1a0f246db6e3b8955813c62f41b698e5a08443eb7b41c8afe4fab08184e508838e1a4210206240e53a50b7b66f736bf6",
+      "containersize": "623572",
+      "depends": [
+        "lm",
+        "lua-alt-getopt",
+        "lua-uni-algos",
+        "lualibs",
+        "luaotfload.windows"
+      ],
+      "name": "luaotfload",
+      "revision": "74324"
+    },
+    {
+      "archive": "archive/luaotfload.windows.r65891.tar.xz",
+      "containerchecksum": "5d4f16b6cb9702155b3174ff8ec4b7f6188ae9868e5ec0411499ac61edbfbb193b2aba4e4614f050c9a49e6b7bc577b924cd51d88f732cf8ecdceae463296cbb",
+      "containersize": "2316",
+      "depends": [],
+      "name": "luaotfload.windows",
+      "revision": "65891"
+    },
+    {
+      "archive": "archive/luatex.r78218.tar.xz",
+      "catalogue-license": "gpl2+",
+      "containerchecksum": "958355b105ff2f603dfd682555aef27c9a7794e6a69f2fce4a6363cc0f835bc884ef60db114b3664e76d26965d41b0516264daf0fcbcdb618022a7a3680f9118",
+      "containersize": "9844",
+      "depends": [
+        "cm",
+        "etex",
+        "hyph-utf8",
+        "hyphen-base",
+        "knuth-lib",
+        "luatex.windows",
+        "plain",
+        "tex-ini-files",
+        "unicode-data"
+      ],
+      "name": "luatex",
+      "revision": "78218"
+    },
+    {
+      "archive": "archive/luatex.windows.r78020.tar.xz",
+      "containerchecksum": "f3f5af9a5a20b56e4a8b05a1995ed7e058baa40b878be07034cc5870fc51e4e79a81432e8d838254e475dcc9793a82302cc780481e3f2116265ad623a628d9d6",
+      "containersize": "2108312",
+      "depends": [],
+      "name": "luatex.windows",
+      "revision": "78020"
+    },
+    {
+      "archive": "archive/luatexbase.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "bec9026e8e32b3204df841f3d7ab25135f1c5e112cfc8b24ebea48def74e0ce49e446a4d45332b5e266002b83a096d901dfa78af4b4d86d7f4123986a9ef1edb",
+      "containersize": "3496",
+      "depends": [
+        "ctablestack"
+      ],
+      "name": "luatexbase",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/luatexja.r81233.tar.xz",
+      "catalogue-license": "bsd",
+      "containerchecksum": "084621416b0c2e8de05092a2a0c3f0beb15dc2f0b6a949fef8b61391d34757162a9ec322a7804f291973389cdd4e321a0cf01137b472da2785cc1c4d3d648add",
+      "containersize": "201524",
+      "depends": [
+        "luatexbase"
+      ],
+      "name": "luatexja",
+      "revision": "81233"
+    },
+    {
+      "archive": "archive/makeindex.r75712.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "6644e9c2818718ca9e1883e4782a25e0e2732292689418d511404b33dd61585ab19f2a60da1da152a251b21ad7bbdea5c62249a88466ee4deb95e15c496f3822",
+      "containersize": "4600",
+      "depends": [
+        "makeindex.windows"
+      ],
+      "name": "makeindex",
+      "revision": "75712"
+    },
+    {
+      "archive": "archive/makeindex.windows.r77973.tar.xz",
+      "containerchecksum": "d333696b67b8d6ff9a7958f8ce97fab1f207a3154c10812e19a9fa4d9d67e7a8f7297c3288c0d4c0cb33765cf20a6b9d74d0393154eac55822530c1269d22ada",
+      "containersize": "20792",
+      "depends": [],
+      "name": "makeindex.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/metafont.r77830.tar.xz",
+      "catalogue-license": "knuth",
+      "containerchecksum": "15646d8dc1222bc3368bab15b67fde99eb6402e821320416f50ebb04e9c75ab42dfafa850c05acf9d01f64180eb090d56c395775211d588edb428f26525b982a",
+      "containersize": "8820",
+      "depends": [
+        "kpathsea",
+        "metafont.windows",
+        "modes"
+      ],
+      "name": "metafont",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/metafont.windows.r77973.tar.xz",
+      "containerchecksum": "053df0d22caaf5e0f724ed542640189b27034819e9cde212c4b593d4e2968982f65ecf657ebcd961e943a3dd3740b29a2ecde5475f2835fd4974a642e7703723",
+      "containersize": "187228",
+      "depends": [],
+      "name": "metafont.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/mflogo.r79618.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "85bf069952c740b2f446d8fc26eae08d219efffd02ccaf01caee9e8b730c7fdb55cd8461ae8b873230dfb3900f298b01f18c260e551cf7184d5847ba0212f314",
+      "containersize": "1592",
+      "depends": [],
+      "name": "mflogo",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/mfnfss.r79618.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "336f0dda1a8e83541df25d9dc63ca75c035dfc0dafbc193504be4804e516c344abe69c30adec887371adc80626cb35a4afba236381bb0a66de84cc4b0c544ba2",
+      "containersize": "2124",
+      "depends": [],
+      "name": "mfnfss",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/mfware.r77830.tar.xz",
+      "catalogue-license": "pd",
+      "containerchecksum": "72fc9a1b0b017942f2bb7dc34d817ded57860d263790f70c545ee932dc4c62b8ce4a4fbce66f35e1cfd6b37d6742a5e3ded297e091f5ce473f0c2d00e4a12749",
+      "containersize": "3308",
+      "depends": [
+        "mfware.windows"
+      ],
+      "name": "mfware",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/mfware.windows.r77973.tar.xz",
+      "containerchecksum": "46b87b51dc5ac2c39691ef713d2f7e8ac38a618a56de3ef0f91bb08dbb710dd6e1a67f527860b8cf622792f29a8770a7e0cfc1fbbccc254d8ba81c488951c1a8",
+      "containersize": "67772",
+      "depends": [],
+      "name": "mfware.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/microtype.r78228.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "ef69aab2e7cca9492a4e245f28428689140a627a44241b6ce0eaa9ba961856c32a81165c10cd6b8c3f7b00a8a173a1b15dc7b04a3f0996ba6c875b0707577c4a",
+      "containersize": "59216",
+      "depends": [
+        "etoolbox"
+      ],
+      "name": "microtype",
+      "revision": "78228"
+    },
+    {
+      "archive": "archive/modes.r77365.tar.xz",
+      "catalogue-license": "pd",
+      "containerchecksum": "8cc8477bb125e5a8254283e54cddb5ce1a8d1b968b89bf5ba6f2d28c1d91cdbaac61d47322db0803c2a6d82ecbe00da65be511e5898136e94640e9cb414f9302",
+      "containersize": "27464",
+      "depends": [],
+      "name": "modes",
+      "revision": "77365"
+    },
+    {
+      "archive": "archive/mptopdf.r80243.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "3ae7dd927813ee0255641b8f7e5beefb33dde5893dbeaa39987476451c419f06d0386d29f3a892f11c92684de1063380927d2dd8a4084773579a398bda858ded",
+      "containersize": "37332",
+      "depends": [
+        "mptopdf.windows",
+        "pdftex",
+        "plain"
+      ],
+      "name": "mptopdf",
+      "revision": "80243"
+    },
+    {
+      "archive": "archive/mptopdf.windows.r65891.tar.xz",
+      "containerchecksum": "35eb0ca823410a804b5a618b22cec4bf680a884c62b4a4c5778f0294d79399f07a56eeaeaaaa562e5d98eae5c54c961b400f9b2c61ba3744b0a19c368cea44e3",
+      "containersize": "2304",
+      "depends": [],
+      "name": "mptopdf.windows",
+      "revision": "65891"
+    },
+    {
+      "archive": "archive/mweights.r77682.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "7bdc19cdd77309d56cc6f0428d48e268a79ddef7fb437a007b8ac1a7c11691395d6f10554d510a5a266404190944d02fde3b6c591565b084ac9d46f62546b66c",
+      "containersize": "1240",
+      "depends": [],
+      "name": "mweights",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/nameref.r80948.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "97d7174b09c07b207704063107fc2282b7b2533f14cf3ffc24db02e1d173084f238eb3b840fff81c952f3ba212913074aebae42dc1bf98c707930dc42a47f91a",
+      "containersize": "3412",
+      "depends": [],
+      "name": "nameref",
+      "revision": "80948"
+    },
+    {
+      "archive": "archive/natbib.r79618.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "0527994cc2d6c24595ade08021400126fb9d08abbc19f6e6252d0c56dad3daf7343e92014753b31b064c9cedc452fc2c6cb57b71f213e1ba429e89ce17347c9d",
+      "containersize": "16604",
+      "depends": [],
+      "name": "natbib",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/ncctools.r51810.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "f7ec6f6c51d2a4f071b85cf28299a4a11eeabaf225c85cd0144bb0971ec3da44ee9aeac7cdd7501d258b7e8cf25b3e3484cd60dbadf0ff3ee05767c713c12dfa",
+      "containersize": "24572",
+      "depends": [],
+      "name": "ncctools",
+      "revision": "51810"
+    },
+    {
+      "archive": "archive/norasi-c90.r60831.tar.xz",
+      "containerchecksum": "5f65927546348815b07c93003a2b0922403d274bfa3d1665d4649c9dbc737df924958c2fd61c1d06cd5e7c1862aff392c8d1e9d827f4ae79e70d9b76467f651d",
+      "containersize": "8716",
+      "depends": [
+        "fonts-tlwg"
+      ],
+      "name": "norasi-c90",
+      "revision": "60831"
+    },
+    {
+      "archive": "archive/oberdiek.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "8984f4dcdf7623fda25c80d0da9b687e8c29ba9ae746085c302adb6c6a165f5d1859896ca6dfd5e590665d7245fc72d402ae22830d3f91e0bdf5c09b9779d405",
+      "containersize": "31916",
+      "depends": [
+        "auxhook",
+        "grfext",
+        "grffile",
+        "iftex",
+        "infwarerr",
+        "kvoptions",
+        "pdftexcmds"
+      ],
+      "name": "oberdiek",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/pagesel.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "f11ff4acaad22aaa3c2b7bda0de8fb02f72536ae453d8d8f5835c093f1ef24fcda2edf5fa46added4104f928a2c5e64f0fe7b2f25afeb66918818a86bfffcc75",
+      "containersize": "2508",
+      "depends": [],
+      "name": "pagesel",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/pdfescape.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "25e9c69209cde2be2cbed5afeee2912023883ad245c7b69a817df1b7ce0ff0d9a47bcc4d0d5e9592f6f8b03db612ac5a24616ca86d08bcab9f44723b966ad890",
+      "containersize": "4268",
+      "depends": [],
+      "name": "pdfescape",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/pdfmanagement.r80541.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "faba83c1fafe5c9022245b74d90171794c4953a3bc7bf9c29b9d724c4e7f94f022e76c89eee35f7b96f53fd9c2420ad5a6de38888a2614352ccf60a209224417",
+      "containersize": "63808",
+      "depends": [
+        "tagpdf"
+      ],
+      "name": "pdfmanagement",
+      "revision": "80541"
+    },
+    {
+      "archive": "archive/pdftex.r79618.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "1df1a9eea3632b5ed9ef4ec742b9745a80e0764784affbc872c6a4156f0239945a0c26f9003f1178bff70a09c8cf13735dd42f33c8ab8ebe0cae8e7c91fc5987",
+      "containersize": "39624",
+      "depends": [
+        "cm",
+        "dehyph",
+        "etex",
+        "hyph-utf8",
+        "hyphen-base",
+        "knuth-lib",
+        "kpathsea",
+        "pdftex.windows",
+        "plain",
+        "tex-ini-files"
+      ],
+      "name": "pdftex",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/pdftex.windows.r78097.tar.xz",
+      "containerchecksum": "8d653a2114c4f5bcee20a0bbb34a2feb05234881d971d58746ed3467feb0b723765e9cf0aa7e96473f71771e877b6079da8a80407b33965a34081aea772dbf26",
+      "containersize": "874164",
+      "depends": [],
+      "name": "pdftex.windows",
+      "revision": "78097"
+    },
+    {
+      "archive": "archive/pdftexcmds.r81091.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "1adec4f5faedd0d6af9051dcdfa2bde4f608159de3a2c33974dea2eef612fd7e32a4dca090ebe3aaeeec40df0faf024c9b8e90882c158b156d727a993829f73c",
+      "containersize": "6332",
+      "depends": [],
+      "name": "pdftexcmds",
+      "revision": "81091"
+    },
+    {
+      "archive": "archive/pgf.r79866.tar.xz",
+      "catalogue-license": "lppl1.3c gpl2 fdl",
+      "containerchecksum": "03b616664e33bbe6dcf54e6cfe86fce58d4e08175c2b1d7dc37d493f61dfd0797ed0abcadafbd591c08c33b117dcee4362f82bf39787fd388dccb2117462dd0a",
+      "containersize": "719492",
+      "depends": [
+        "atveryend",
+        "fp",
+        "graphics",
+        "pdftexcmds",
+        "xcolor"
+      ],
+      "name": "pgf",
+      "revision": "79866"
+    },
+    {
+      "archive": "archive/plain.r75712.tar.xz",
+      "catalogue-license": "knuth",
+      "containerchecksum": "797e0566127d23302d5713031b7edc0a8dd8041b0911219c1a5d80e91a49ec80b59fbe2f7ed16253b8976a52f045ae0878807a4eab1913314e91de12f9bd26d8",
+      "containersize": "29116",
+      "depends": [],
+      "name": "plain",
+      "revision": "75712"
+    },
+    {
+      "archive": "archive/platex.r80015.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "30c8b730e095662c5d751296b463417610dedbc34d29320d24eb0517ec14366864dc4cef9295ff5f7eba43a5c88be4dc3d2d07ee8adbe1421396d907971ef252",
+      "containersize": "42292",
+      "depends": [
+        "babel",
+        "cm",
+        "firstaid",
+        "hyphen-base",
+        "knuth-lib",
+        "l3kernel",
+        "l3kernel-dev",
+        "latex",
+        "latex-base-dev",
+        "latex-firstaid-dev",
+        "latex-fonts",
+        "platex.windows",
+        "ptex",
+        "ptex-fonts",
+        "tex-ini-files",
+        "unicode-data",
+        "uptex"
+      ],
+      "name": "platex",
+      "revision": "80015"
+    },
+    {
+      "archive": "archive/platex-tools.r72097.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "ef0f2f55858364f3d45e94677ba66a90c22bd2095ef78ead503fdc0986e1fbbfb72fac25b2d096c699208f672da63070269bbeacb46255cefda611c8c010004e",
+      "containersize": "8284",
+      "depends": [],
+      "name": "platex-tools",
+      "revision": "72097"
+    },
+    {
+      "archive": "archive/platex.windows.r67319.tar.xz",
+      "containerchecksum": "c73ccc1ae2d123c995c5e72a068d654e5d65f5557536bf2cb8f09236026354440d40ae029c0ecc64611557db6f45fd9b985157e9441c94b09487e203e163708c",
+      "containersize": "2388",
+      "depends": [],
+      "name": "platex.windows",
+      "revision": "67319"
+    },
+    {
+      "archive": "archive/preprint.r30447.tar.xz",
+      "catalogue-license": "collection",
+      "containerchecksum": "66ef40f1f9bc1ef3348923e781ad92dd0174b9c45e16c97662f30971a449dd74580391e1f23fed031a41995e65ff90a6785328de0372cea53e3ce946da469d60",
+      "containersize": "7064",
+      "depends": [],
+      "name": "preprint",
+      "revision": "30447"
+    },
+    {
+      "archive": "archive/pslatex.r79618.tar.xz",
+      "catalogue-license": "lppl1",
+      "containerchecksum": "209bbcf1800cae5a7a2144f70267ff473e2ecc13115b240b0b5d4ec530547b6ad01cd92af05dee712c84b8362bb7d837c6eaf2bb96122a5396acb3bc73d13114",
+      "containersize": "5832",
+      "depends": [],
+      "name": "pslatex",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/psnfss.r79618.tar.xz",
+      "catalogue-license": "lppl1.2",
+      "containerchecksum": "5f24616f65b3b441938f192bf61599abbce128f2c9bddcb0d41fa1d062e77f8dea6eff8d2b194f99f73f4656eee08385fa67728a5a06cb23dc927955fd41d5d1",
+      "containersize": "11952",
+      "depends": [
+        "graphics",
+        "symbol",
+        "zapfding"
+      ],
+      "name": "psnfss",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/pspicture.r15878.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "139d160fa67dbb7cc932fc75dba80dd46a55a1dd5973b27a6a5dd38a6035cb367441b178acaf3c11859ad60103283774ee5e2623a083a0336d5c2ff74a7b82fd",
+      "containersize": "1804",
+      "depends": [],
+      "name": "pspicture",
+      "revision": "15878"
+    },
+    {
+      "archive": "archive/ptex.r77830.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "de69e2b2d8b92cd75d384527396a5c13818e3ad8e892c33f8408bcbae7a329b55fece81f8637912285b338f3a06652ee573bc6824efb2ab84a0d18b9683fe679",
+      "containersize": "692",
+      "depends": [
+        "cm",
+        "etex",
+        "hyphen-base",
+        "knuth-lib",
+        "plain",
+        "ptex-base",
+        "ptex-fonts",
+        "ptex.windows",
+        "uptex"
+      ],
+      "name": "ptex",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/ptex-base.r64072.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "b937359bde7ade3645edb6435a824ee6af66e51e7cb518694706224e63e4d92391911f01745d331cb92e62c34c085aa5f284babacf6f7ab0a0474cbf06b00859",
+      "containersize": "10060",
+      "depends": [],
+      "name": "ptex-base",
+      "revision": "64072"
+    },
+    {
+      "archive": "archive/ptex-fonts.r64330.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "d625f45f7211eca1152a16814ce87814cc19eb7d6646d4f66971eb08eeec50bcf91ddcc253f4ffe24418a3e2a989ce10c03a3536730ac286980742cdfa22fe67",
+      "containersize": "14264",
+      "depends": [],
+      "name": "ptex-fonts",
+      "revision": "64330"
+    },
+    {
+      "archive": "archive/ptex.windows.r78020.tar.xz",
+      "containerchecksum": "f8380355ac8918a3afbbccab9a0a7c3e1b78fe02e7dba685e3c484da8904a873039d42c2a20f9bec469143e5c7277835e4f1e456c957203c532dcf5e0db7a5d9",
+      "containersize": "1183696",
+      "depends": [],
+      "name": "ptex.windows",
+      "revision": "78020"
+    },
+    {
+      "archive": "archive/refcount.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "a3cf2f2dcea4641d19f96cee5631f3c218770f33eb4ffb9560f2c33e1e7911911039680c89aae98807f9509f2fdaa6c76ff8d2e240b1c7e99b99284b5628191c",
+      "containersize": "3068",
+      "depends": [],
+      "name": "refcount",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/rerunfilecheck.r79461.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "bdca3107b24a51cdc5b8284b25822a6f235723967a5dce8055ed34299b5ce4cb7cbd14f359f11c6ff7dbdce558ccdf5e2626adbd5f36bba83b26e37382b8d598",
+      "containersize": "3156",
+      "depends": [
+        "atveryend",
+        "uniquecounter"
+      ],
+      "name": "rerunfilecheck",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/revtex.r67271.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "3c0c008929457a405cabd699a6bdbb0c4ad2afde1c7155b163c52e9564f15718bddec782abfb6336e55c77ba1d0d0d88a1da39420ed1116f21efc1e4c93d4751",
+      "containersize": "67824",
+      "depends": [],
+      "name": "revtex",
+      "revision": "67271"
+    },
+    {
+      "archive": "archive/sansmathaccent.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "31dc5396576113f6b0e2def3212e71ed9b241927a1e943bdf80da45859f75dbfa47ab8e8afe40cb63ed9885dba94154dd2a095bd35a997bb043c371ddb72f2ff",
+      "containersize": "10628",
+      "depends": [],
+      "name": "sansmathaccent",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/scalerel.r79618.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "be3d07c8e0320eb3c18762319abb54086bba374d54e0f855efd205d23adc2035577e8885f3fd23189cffb12756cd06d381211a801a34c1678433a3bc570f13b2",
+      "containersize": "3044",
+      "depends": [],
+      "name": "scalerel",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/scheme-basic.r54191.tar.xz",
+      "containerchecksum": "027a1cd0dd4fc5da2427864bb49fc885a00bec6e8a74da24ce9cd781c69bf4288ddfc3c790307ed48052a8fc00c1989d3939b253da6638370adbb1c43348749b",
+      "containersize": "440",
+      "depends": [
+        "collection-basic",
+        "collection-latex"
+      ],
+      "name": "scheme-basic",
+      "revision": "54191"
+    },
+    {
+      "archive": "archive/setspace.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "84ebbfe27f1eb70f76eba8397cd235868ea8a23d692e4b817bf81740e70f9cf273022ed763f2a23bc8a01b4de20c066d86880767426b63da7687cb005e7d456f",
+      "containersize": "7372",
+      "depends": [],
+      "name": "setspace",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/stringenc.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "581007b261584771dcaedefa982511c8e9869a085ae6da15b13fad86ec5b832ea17c96067eaa66c302f1af7624de0b4f3edf402abf54d8993b2d8e32ef73d1b2",
+      "containersize": "23384",
+      "depends": [],
+      "name": "stringenc",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/svn-prov.r79618.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "469cb75a3d37250331e717f591dce665b2d704ec491f6da238bfbcb137da94615ce94edd00c2d699ade97e4f7a50b4d4ca4e78f90b654e8123193f22594026f8",
+      "containersize": "2424",
+      "depends": [],
+      "name": "svn-prov",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/symbol.r77161.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "058eb735dc19f76b9431069de9f5ce2fcbeb1d52a1e49906744e824c48567c0e9c76dc09dec6d078e5c3c79caa08f1cabad8933f9dcfec47b5385d62328154b5",
+      "containersize": "36104",
+      "depends": [],
+      "name": "symbol",
+      "revision": "77161"
+    },
+    {
+      "archive": "archive/synctex.r66203.tar.xz",
+      "containerchecksum": "cbe1f8c6d64619f742003c01566d55b675724f5d03681ad53dc1f58ff7314af88000ba25ea74e4fcfb07ece6160be6976ac8e69a9a1b524f223f5b80f350deb0",
+      "containersize": "464",
+      "depends": [
+        "synctex.windows"
+      ],
+      "name": "synctex",
+      "revision": "66203"
+    },
+    {
+      "archive": "archive/synctex.windows.r78097.tar.xz",
+      "containerchecksum": "f483491e431e8209776ab8cd3b513d028847d4c16907c0175a97d49cd75b36ffdeb3c59af906efdac36fa1dfec90cc0ab2b11214f9b088395c542c9ab6a0a657",
+      "containersize": "182348",
+      "depends": [],
+      "name": "synctex.windows",
+      "revision": "78097"
+    },
+    {
+      "archive": "archive/tagpdf.r81142.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "3c6ccf0d75476399b9a923e7a383042d43118eed6e8415b008c22ced889a4cfaecf42c39e16a5d9a94e8d9a55895d3a4a10edb63a1da1bd4fcdc3970474ebc16",
+      "containersize": "44168",
+      "depends": [],
+      "name": "tagpdf",
+      "revision": "81142"
+    },
+    {
+      "archive": "archive/tex.r77830.tar.xz",
+      "catalogue-license": "knuth",
+      "containerchecksum": "561e31957430aa30c28ee8e56f8cd36acae1f4bc57bcf207d5353273d9ade4e130985e357a770d0c61e639e62a950c88fd7fd255165199c51c3525cd048be4ea",
+      "containersize": "892",
+      "depends": [
+        "cm",
+        "hyphen-base",
+        "knuth-lib",
+        "kpathsea",
+        "plain",
+        "tex.windows"
+      ],
+      "name": "tex",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/tex-ini-files.r78524.tar.xz",
+      "catalogue-license": "pd",
+      "containerchecksum": "bb60c588186061ea9489ca7c2778d0cb2ddc9d6628d39433938596b3a5ba6d688cce7fed1840a7fb281ea3379df897303d6e1bd33cc5d2bc46e7395416739627",
+      "containersize": "4628",
+      "depends": [],
+      "name": "tex-ini-files",
+      "revision": "78524"
+    },
+    {
+      "archive": "archive/tex.windows.r77973.tar.xz",
+      "containerchecksum": "3aed3b13aa83fead9d1f2ed39a15a7b0044279f406177c0b6f3f0e5b96c93b5b1529532f5196171ed06e1ec17c9d26e3ee47e7cc9c9ec75d112986ab0f3a81cc",
+      "containersize": "156756",
+      "depends": [],
+      "name": "tex.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/texlive-common.r80691.tar.xz",
+      "containerchecksum": "83d433f3844c2fe7a8493c995007c12a7f2aeb58d5024f3eeea8e4cabbf853a953d6cdbc5fffbea79bfc1675b676bf7816a97584265bf2d644f547492fb8b467",
+      "containersize": "348",
+      "depends": [],
+      "name": "texlive-common",
+      "revision": "80691"
+    },
+    {
+      "archive": "archive/texlive-en.r79177.tar.xz",
+      "containerchecksum": "8234af4678311cddb7f8bfb608c525719094ea36df2826325406b4654b2ba1d3507066744f4d1cfb5e123f99c7c642d4a7e953e8f5fee1bb0de8c7ce16eed06e",
+      "containersize": "272",
+      "depends": [],
+      "name": "texlive-en",
+      "revision": "79177"
+    },
+    {
+      "archive": "archive/texlive-msg-translations.r80618.tar.xz",
+      "containerchecksum": "fca3c9eb510036a1c9062b1ed40903786270f1a33bfc54d82b8a1a7301b10580c28c10433199cc3aaacbd27a21ac07331a2265689a6ec5bd6035c2c15bd676b6",
+      "containersize": "153356",
+      "depends": [],
+      "name": "texlive-msg-translations",
+      "revision": "80618"
+    },
+    {
+      "archive": "archive/texlive-scripts.r81442.tar.xz",
+      "containerchecksum": "77cb69434c1fba03dc3d1cb930638ed1fbd38a372d3c75174289385e83702ac31b6a50b36c49a9b6b42a3e3b806239b42cae9edd8d0fac2d9b83801d035dde1b",
+      "containersize": "783964",
+      "depends": [
+        "texlive-scripts.windows",
+        "texlive.infra"
+      ],
+      "name": "texlive-scripts",
+      "revision": "81442"
+    },
+    {
+      "archive": "archive/texlive-scripts-extra.r78162.tar.xz",
+      "containerchecksum": "1c78c711e8eb7de3302f930e81a2af7b40d75f8aa10a1f543d63a112ebaec39f749d6d2f03d2bb17eab2a7bb4b73335d59f68cd8141e79126fc8802afbaaabd0",
+      "containersize": "22124",
+      "depends": [
+        "texlive-scripts-extra.windows"
+      ],
+      "name": "texlive-scripts-extra",
+      "revision": "78162"
+    },
+    {
+      "archive": "archive/texlive-scripts-extra.windows.r77973.tar.xz",
+      "containerchecksum": "eedb0273c4127eb36d8a2e79af74c767a4b56911202dec0f44316c9b62533b6c2c06976dcb275a28c334df0b74697c85ea82c15d7671eef54674a27ae21c3154",
+      "containersize": "5076",
+      "depends": [],
+      "name": "texlive-scripts-extra.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/texlive-scripts.windows.r77973.tar.xz",
+      "containerchecksum": "f531a4b66ef32dd012ee22ba00920445c0201fe3990c3d34f9f3a6f8048cd818d28725af33fd6af056a1656dd81bfcfb6b5986bb32ffc51be5a66dd0e25fdb5b",
+      "containersize": "60588",
+      "depends": [],
+      "name": "texlive-scripts.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/texlive.infra.r80721.tar.xz",
+      "containerchecksum": "c18cf095e6e65350138222112775ed19d13b353917a345fd4cb98108005679e33f88592f5dd763f8d527e210e4b75894acf34258338c0a18cea4c35fde7b2fc6",
+      "containersize": "476936",
+      "depends": [
+        "texlive.infra.windows"
+      ],
+      "name": "texlive.infra",
+      "revision": "80721"
+    },
+    {
+      "archive": "archive/texlive.infra.windows.r77973.tar.xz",
+      "containerchecksum": "0ba6744c88bb8d56f87c5cd213f33729c4850f36a27a66d00ee481920c3052e622358370e8cf4f8202926ff22fb70c24d581f846aab750a09ddcafc1b17ca8f8",
+      "containersize": "3086180",
+      "depends": [],
+      "name": "texlive.infra.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/textcase.r77682.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "0041c32521e08c54c91935ec7287699198d007d09350c197c495b6d439ecb65075dedaa8c8670df03b5a2162b804f56aa57396fea528f3e3044873af2c6ef123",
+      "containersize": "1912",
+      "depends": [],
+      "name": "textcase",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/threeparttable.r77682.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "eb79a5d52f46d62d198e8b9db0e1d85eb0065a03ee4f81329cd6a4120ef30b2e2658a7253fd4d417a183172fe3eb3268ea28abebe50930c6e9a04b81c0a919ea",
+      "containersize": "5440",
+      "depends": [],
+      "name": "threeparttable",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/tipa.r79618.tar.xz",
+      "catalogue-license": "lppl1.2",
+      "containerchecksum": "6e9290916d8bb72e45d68fb988eb31ffc7dce0a51476af55a7b4d89f5d384c32a65b62d95ab3a0bc960696a0e2a264c05d2215bd2d4f3b3e9a5a09a09c8bdf9c",
+      "containersize": "2876100",
+      "depends": [],
+      "name": "tipa",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/tlgs.windows.r80216.tar.xz",
+      "catalogue-license": "collection",
+      "containerchecksum": "287ae5e10caaf4dac4ab7e3c3ef36e1faf965473d3e1193be4039220e1dc4cb94338b07776bd9bcafbcca78268c328464306614c36165f39673a7aada2eb69a9",
+      "containersize": "8889140",
+      "depends": [],
+      "name": "tlgs.windows",
+      "revision": "80216"
+    },
+    {
+      "archive": "archive/tlperl.windows.r77975.tar.xz",
+      "containerchecksum": "0e6294471128d2975e5e5ec30725c3d609be4d5f5bb8639b7a55cf612258dc8d3cd7288b06834451ce1967158c6fa558d09579688d35a01b21cc2d6fcc51304d",
+      "containersize": "7470868",
+      "depends": [],
+      "name": "tlperl.windows",
+      "revision": "77975"
+    },
+    {
+      "archive": "archive/tlshell.r78053.tar.xz",
+      "containerchecksum": "e9ab63f7a5663368b51119883fde38ab475b828c2a275b1efdbb5cf61faf79bc05c7854c3ba3726ca765bb0a350230c45e316706d5c56768cc7b7f5987f8d0e4",
+      "containersize": "33580",
+      "depends": [
+        "tlshell.windows"
+      ],
+      "name": "tlshell",
+      "revision": "78053"
+    },
+    {
+      "archive": "archive/tlshell.windows.r78053.tar.xz",
+      "containerchecksum": "7e5c5cc9bb7edf2be64989733642e3d46d8ae312eb8a8de12c8ad859f8cca9e8893aeee1776b6c2a3602491ee5d7d87cc64be6c107135970d8e55cd86ae09b53",
+      "containersize": "3457628",
+      "depends": [],
+      "name": "tlshell.windows",
+      "revision": "78053"
+    },
+    {
+      "archive": "archive/tools.r80868.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "3a9a104e254e20bb34413ed2e64d515d10ca01dc9e628a09ca792470eca687b60203da51ace2e7be11fe6a234cb866652f64b959b79bbddc7871558b71e27263",
+      "containersize": "49524",
+      "depends": [],
+      "name": "tools",
+      "revision": "80868"
+    },
+    {
+      "archive": "archive/totpages.r79618.tar.xz",
+      "catalogue-license": "lppl1.1",
+      "containerchecksum": "29a9e235bb8af53e18681cfa82f545f9aeada222af3a2ea292539134851f19f4b0c5df8797df89defd57931444b4a59fd2b4adb62fcaf71b26dbeb82948076ce",
+      "containersize": "3020",
+      "depends": [],
+      "name": "totpages",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/translator.r77682.tar.xz",
+      "catalogue-license": "lppl gpl",
+      "containerchecksum": "c2449e35834a2b42a8c0af1561601abbd19cc30d631cc0d6faa3cdade6c64951d11a181917d5212978e06be11651e46533c8c9c28517414bdcc4718822ec1143",
+      "containersize": "28316",
+      "depends": [],
+      "name": "translator",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/trimspaces.r77682.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "999b334584d7a6114a9fba35fc8151b8874582bbb4cfb806c9027128ad7d7236187fc6da30cf9576e07f5bb33bacac12aebead1dc39482f1a9142fa71d4a7aa8",
+      "containersize": "920",
+      "depends": [],
+      "name": "trimspaces",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/ttfutils.r77830.tar.xz",
+      "containerchecksum": "98a8170607ba98f07cb48a78b51481fba68c2d25e14dc9bb3087b3ee5d26c4122bb0666f59d6381a385a30d35dc587c919a2cfeda6e48e480e401c4ec2ffb03d",
+      "containersize": "108724",
+      "depends": [
+        "ttfutils.windows"
+      ],
+      "name": "ttfutils",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/ttfutils.windows.r77973.tar.xz",
+      "containerchecksum": "854b0f7cfcab09bb128c5a811d854aedfb7cc2d00f4388fd89f56519baca1a4b9d6e7bcb81bce8445c48a6d19500b5cae9f598c6e5d38b2ec23abb3d936e98bf",
+      "containersize": "530448",
+      "depends": [],
+      "name": "ttfutils.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/uhc.r16791.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "b5e722e7a72d2efcd89c969c10291779a2885603817374e4318f59b4042b8890df967503016d08a91e30ba8cbbc6f1838843644f06cf44766a7096efdd3bf905",
+      "containersize": "3600148",
+      "depends": [],
+      "name": "uhc",
+      "revision": "16791"
+    },
+    {
+      "archive": "archive/ulem.r78931.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "885857de612d2c43f05bae93653efa52b7ae658b3d1ddd83f5c39afb9a87cfab82872a65c99da1dde539bab02fb04628b80a4214f2b5d749606395493dade86b",
+      "containersize": "6532",
+      "depends": [],
+      "name": "ulem",
+      "revision": "78931"
+    },
+    {
+      "archive": "archive/unicode-data.r80380.tar.xz",
+      "catalogue-license": "lppl1.3c other-free",
+      "containerchecksum": "45f63c930ac35d6072fb51f2575bc5d56df79422b26a26523f03af95b5599bd5867c7ac527d787256fe4df9afa4ae9ff4c4b8a25d30ede1ebec951cdc34be534",
+      "containersize": "323356",
+      "depends": [],
+      "name": "unicode-data",
+      "revision": "80380"
+    },
+    {
+      "archive": "archive/unicode-math.r78251.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "93fe2940832b0b06aa193b1d1986a3cfa5b24f1d9cb8de6609b4e11236b95858c0dce05ef50021c94764e26fc9b4d02c032461fce45f070bcb5b3ce99f8f43b5",
+      "containersize": "42260",
+      "depends": [
+        "amsmath",
+        "fontspec",
+        "lm-math",
+        "lualatex-math"
+      ],
+      "name": "unicode-math",
+      "revision": "78251"
+    },
+    {
+      "archive": "archive/uniquecounter.r79461.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "37e18ccc52fbb4c8acb84226af85da37d4ccc0775b5bf52cdac0568841e3c67bb26ee29711c60cbe01cbfc7a295ea584965b80c072c1bb793bc464de04436f90",
+      "containersize": "2300",
+      "depends": [],
+      "name": "uniquecounter",
+      "revision": "79461"
+    },
+    {
+      "archive": "archive/uplatex.r80015.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "d220cf39a668ed5854a859618f025253fbdeaa9fd0676c6830ae9deac08796c97015b5f52c60eae2d929c2dab0d18235837b4ff817999ef841fd91e56e746f60",
+      "containersize": "14820",
+      "depends": [
+        "babel",
+        "cm",
+        "firstaid",
+        "hyphen-base",
+        "knuth-lib",
+        "l3kernel",
+        "l3kernel-dev",
+        "latex",
+        "latex-base-dev",
+        "latex-firstaid-dev",
+        "latex-fonts",
+        "platex",
+        "tex-ini-files",
+        "unicode-data",
+        "uplatex.windows",
+        "uptex",
+        "uptex-fonts"
+      ],
+      "name": "uplatex",
+      "revision": "80015"
+    },
+    {
+      "archive": "archive/uplatex.windows.r65891.tar.xz",
+      "containerchecksum": "bef83f409be8984930994fdfc9eba086d15df00ab204c0ee6fc85f77988daf2f2c20325288557858ea9634e4b6bc3c0af958d37892380872ef987e38c28d3432",
+      "containersize": "2384",
+      "depends": [],
+      "name": "uplatex.windows",
+      "revision": "65891"
+    },
+    {
+      "archive": "archive/uptex.r77830.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "e518d95cb1f9f7b769c3a030d83f84adb1fe82551c70a4f13d651e4a55dac65183453c6cbe9be77e0fbc03ff6369c5e26eb57936b7a6039ce00dafb1f3d6e8ef",
+      "containersize": "912",
+      "depends": [
+        "cm",
+        "etex",
+        "hyphen-base",
+        "knuth-lib",
+        "plain",
+        "ptex-base",
+        "uptex-base",
+        "uptex-fonts",
+        "uptex.windows"
+      ],
+      "name": "uptex",
+      "revision": "77830"
+    },
+    {
+      "archive": "archive/uptex-base.r77840.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "3e30ef7f14bb136c8ba3029077502f4c854c6d231e4776a412a0c02926d9475225c54af2d897445506e5cbf719ef37177898798513db5108f5a5c96c10ce10f2",
+      "containersize": "9800",
+      "depends": [],
+      "name": "uptex-base",
+      "revision": "77840"
+    },
+    {
+      "archive": "archive/uptex-fonts.r74119.tar.xz",
+      "catalogue-license": "bsd3",
+      "containerchecksum": "358149c060042968eb11748e778499c419eb68419a86842a4228c18b95cc1c474095d9ce75885bcf1493242fa11849bd209a7e0c21f4cfdfa09ebc3ebeaf0021",
+      "containersize": "168104",
+      "depends": [],
+      "name": "uptex-fonts",
+      "revision": "74119"
+    },
+    {
+      "archive": "archive/uptex.windows.r78020.tar.xz",
+      "containerchecksum": "e1a90d17b80937017690d7ee02c09f75a83690197ec333bf3293b477c336a3e3adfa5a4bdf1514523f908c608bb0bb9908e236944636dc316e4b5ba8dd5dc6b6",
+      "containersize": "1431444",
+      "depends": [],
+      "name": "uptex.windows",
+      "revision": "78020"
+    },
+    {
+      "archive": "archive/url.r77682.tar.xz",
+      "catalogue-license": "lppl",
+      "containerchecksum": "4d036b664abd4917c9237aaa84bd5f93baa5589fda698543ac31fe18ab686ec25926a127733435a0cb5f4230d0d3be05b392c0395eb57991e3e9f0b93fe4a35a",
+      "containersize": "5516",
+      "depends": [],
+      "name": "url",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/wadalab.r42428.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "2d603ccfa92e8ef9abe91f5afaf490c7c8476061679f7a54c22879bb90b4d874f9e0e533e25aafb94fee2ff512f689ec96d25ed7ed42d0ae90c5e05985daadeb",
+      "containersize": "17772744",
+      "depends": [],
+      "name": "wadalab",
+      "revision": "42428"
+    },
+    {
+      "archive": "archive/wintools.windows.r77973.tar.xz",
+      "containerchecksum": "e223f8d037566dc7ae041bf0a5ebaaa1f7f8f8e66d3762bfa87d67ba60bec94ac037517406e50b0d002ed2d825fe2548c8e9a2f592516aca8cbdb370b0c6f803",
+      "containersize": "5910132",
+      "depends": [],
+      "name": "wintools.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/xcjk2uni.r54958.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "db0be3360dc3d6373866c9d27900f8dba9353bcf92d219f9f0b82532e2855210230a06b87d1ab6eef7e1f96c54e46884e6827395affb9375120b7cf8d2fbb99b",
+      "containersize": "200052",
+      "depends": [],
+      "name": "xcjk2uni",
+      "revision": "54958"
+    },
+    {
+      "archive": "archive/xcolor.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "3ba03742b310e82e5d51df140ac1322afd46d0e18700e3b827f6d5771fd94ee2d82e3d284c548c8159f1360a8ec0c085c65e33c03dc71fb9f308ad66e4f930aa",
+      "containersize": "18300",
+      "depends": [],
+      "name": "xcolor",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/xdvi.r79618.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "48c9f6f3261207612308353bf1b26e95a870a310c3bd5b27e681fcb75d323ac0501df80329a090879190cd997d46f852ef9b5199c21c4976636f90253b15bcbe",
+      "containersize": "6820",
+      "depends": [],
+      "name": "xdvi",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/xecjk.r80059.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "40e4c9c5f2195021cde4859da7b137de0cdf0c96b83f7ddbf724c682e1dd07276cb83bf4004b2b7cb5f90b6033da54940b3c58aeb2ca231b9ce449ee32d3a3d8",
+      "containersize": "245112",
+      "depends": [
+        "ctex",
+        "fontspec",
+        "l3kernel",
+        "l3packages"
+      ],
+      "name": "xecjk",
+      "revision": "80059"
+    },
+    {
+      "archive": "archive/xetex.r80015.tar.xz",
+      "catalogue-license": "x11",
+      "containerchecksum": "72d91a2f4b89926d30a2c9e6b230eb71bc4cf300614dfe6287123de2807b06c4e02aeb6a74b3132d5eec6d2a8c96abd289c316a5ec151c2ac718e3d2ecca2589",
+      "containersize": "7988",
+      "depends": [
+        "babel",
+        "cm",
+        "dvipdfmx",
+        "etex",
+        "firstaid",
+        "hyphen-base",
+        "knuth-lib",
+        "l3kernel",
+        "latex",
+        "latex-fonts",
+        "lm",
+        "plain",
+        "tex-ini-files",
+        "unicode-data",
+        "xetex.windows",
+        "xetexconfig"
+      ],
+      "name": "xetex",
+      "revision": "80015"
+    },
+    {
+      "archive": "archive/xetex.windows.r77973.tar.xz",
+      "containerchecksum": "40fab41d6359924d1b21f61fe2306ba31d3b78532d7fbd1e8e4e8fd0fad50ef76d0c053d63aaec5de5aa028ea64503662c8298e295925449488a237f7da997bb",
+      "containersize": "10883596",
+      "depends": [],
+      "name": "xetex.windows",
+      "revision": "77973"
+    },
+    {
+      "archive": "archive/xetexconfig.r45845.tar.xz",
+      "containerchecksum": "62b130d16ac01845df5acb1a10e487408208b0c4369d58892a83a42609b3dc92589195540154d1e07a9cb528e8e4ca65009dfef236efd53b9cfbce0a942c5b01",
+      "containersize": "532",
+      "depends": [],
+      "name": "xetexconfig",
+      "revision": "45845"
+    },
+    {
+      "archive": "archive/xkeyval.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "e4f77650932e1ce95396fdf884dbda84ce3e95bb494825d231ab9e8441392efe3df5e1f5214e741ebf276619ab700fb313ea7304ab0be93121ec89a11377d8a8",
+      "containersize": "9108",
+      "depends": [],
+      "name": "xkeyval",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/xpatch.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "05b299a20058aca84f0d953977dd6463a053394d663ed3e71f4bccee3d0ab3e398214856c07b84184a0843f541e92ef8f89e5fdb11249914860bd717ac2c2aee",
+      "containersize": "1944",
+      "depends": [
+        "etoolbox"
+      ],
+      "name": "xpatch",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/xpinyin.r80459.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "6f3774574dd71e5d02ad330b84b8743435993dc9d78980b3034b840530ea08b53a2d42ff66bb890d5146e05eac859435318c85dafb63ea821f6fe2833ed8b03d",
+      "containersize": "398948",
+      "depends": [],
+      "name": "xpinyin",
+      "revision": "80459"
+    },
+    {
+      "archive": "archive/xstring.r77682.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "213f663184838c2113939b8c3bfbeb344ed37db5dd040e0f21834675136310ed7256cc50f827f29695feb758031b9c6f859e1696c15ac57a6d3e157b7c894dc5",
+      "containersize": "11544",
+      "depends": [],
+      "name": "xstring",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/xunicode.r77682.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "6291b65553ff05b9abc52b4a07cc0ff7aeeed3b1cc565fdb27ceefe5a0fcbe438b0d916d30804e8fe31a750018ff2a993597f21810cc45473ad547b6742e903b",
+      "containersize": "25760",
+      "depends": [
+        "tipa"
+      ],
+      "name": "xunicode",
+      "revision": "77682"
+    },
+    {
+      "archive": "archive/zapfding.r77161.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "20b91c6136a12eb88b104d1171e1c9d7f09f592f70231404af9eadeee2c29d00e957a4628697649436476fd5385a39843bef0007959897c87a6789af3ab21eb5",
+      "containersize": "46940",
+      "depends": [],
+      "name": "zapfding",
+      "revision": "77161"
+    },
+    {
+      "archive": "archive/zhmetrics.r79618.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "351dea4f4a8d09945d5bfac4abf605b06697a6666463bf968068dfc3b034c0cbd137a2856847ef692351162da88f3d9da07eae4b6d25c1930ebaed16c0c8a728",
+      "containersize": "31196",
+      "depends": [],
+      "name": "zhmetrics",
+      "revision": "79618"
+    },
+    {
+      "archive": "archive/zhmetrics-uptex.r40728.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "1e068a0b402a5c69b44a86d797cb24266b2883c698decd8b8464c99b131d292cc5ac44249ba8e89dc0a414d6f12d73d4c069ffc3081cfa4b9926ca412bfc3dd6",
+      "containersize": "31628",
+      "depends": [],
+      "name": "zhmetrics-uptex",
+      "revision": "40728"
+    },
+    {
+      "archive": "archive/zhnumber.r80458.tar.xz",
+      "catalogue-license": "lppl1.3c",
+      "containerchecksum": "0df6b3ca0aa9e503696ea0b60bd92490d522ea5e0fd8d771d14245538c019216642db986bd1c5679233f7304251da1223ca2491a3da093bf0f893d12344df72b",
+      "containersize": "9828",
+      "depends": [],
+      "name": "zhnumber",
+      "revision": "80458"
+    },
+    {
+      "archive": "archive/fontname.r75544.tar.xz",
+      "catalogue-license": "gpl",
+      "containerchecksum": "318eaa7cdc310bb651d8dd0df92adcfc0e20fd5e98a670314075ba1241287a5f14021c27acf253b2930c1c0d677c8fcd6ce4f53dfc409c4d36c34c51672a8043",
+      "containersize": "17528",
+      "depends": [],
+      "name": "fontname",
+      "revision": "75544"
+    },
+    {
+      "archive": "archive/kastrup.r15878.tar.xz",
+      "catalogue-license": "other-free",
+      "containerchecksum": "d7cbd22ead6633284e9d114d90b2cb47924bfeb10c15eb350e4c2f82b883930c953410362313cdf8ac476a68cfa3a9b020217097909504b97a8ecd7addbc8d97",
+      "containersize": "1388",
+      "depends": [],
+      "name": "kastrup",
+      "revision": "15878"
+    },
+    {
+      "archive": "archive/newtx.r78101.tar.xz",
+      "catalogue-license": "lppl1.3",
+      "containerchecksum": "0ad536f62eba6a38da9dad5e9a14dfe931eb5c185ead490e67a959f8720944e36747e145bc30c2cb17f3b69b8bdde4f645e7022b3d76a2cd8bdd3ff1b22b1120",
+      "containersize": "6073248",
+      "depends": [
+        "kastrup"
+      ],
+      "name": "newtx",
+      "revision": "78101"
+    },
+    {
+      "archive": "archive/libertinus-fonts.r72484.tar.xz",
+      "catalogue-license": "ofl",
+      "containerchecksum": "234dc32fa5b1f1c7a974444b264a1c258b7a12e1658f45146135d3f75ea8e94b4860282da79b5cdeb587c65f12d7476006d8546505c2842c306be72f51ee21df",
+      "containersize": "1795384",
+      "depends": [],
+      "name": "libertinus-fonts",
+      "revision": "72484"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="underbranch-session" content="__UB_SESSION__">
+  <title>UnderBranch · Lucent Workspace</title>
+  <link id="brand-favicon" rel="icon" href="/brand/underbranch.ico" sizes="any">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a href="#home" class="brand" id="switch-project" aria-label="UnderBranch 项目主页"><span class="brand-mark"><img src="/brand/silhouette-64.png" srcset="/brand/silhouette-128.png 2x" alt=""></span>UnderBranch</a>
+    <div class="project-title" id="project-heading" hidden>
+      <button id="project-rename" title="重命名项目"><strong id="project-title"></strong><span data-icon="edit" aria-hidden="true"></span></button>
+      <form id="rename-form" hidden><input id="rename-name" aria-label="新项目名称" maxlength="80" required><button type="submit" title="确认重命名" aria-label="确认重命名" data-icon="check"></button></form>
+      <div class="project-path">
+        <button id="project-folder" title="复制项目路径"></button>
+        <button id="reveal-project" data-icon="folder" title="在资源管理器中打开" aria-label="在资源管理器中打开"></button>
+      </div>
+    </div>
+    <div class="controls top-actions">
+      <button id="layout-button" class="icon-button" data-icon="layout" title="布局" aria-label="布局" hidden></button>
+      <button id="project-history" class="icon-button" data-icon="history" title="版本历史" aria-label="版本历史" hidden></button>
+      <button id="export-menu" hidden><span data-icon="download" aria-hidden="true"></span>导出</button>
+      <button id="compile-config" type="button" class="configuration" aria-label="编译配置" hidden>XeLaTeX</button>
+      <button id="return-workspace" hidden>返回工作区</button>
+      <button id="runtime-open" title="查看运行模式、工具路径和完整性">编译环境</button>
+      <button id="settings-button" class="icon-button" data-icon="settings" title="软件设置" aria-label="软件设置"></button>
+    </div>
+  </header>
+  <div id="connection-status" class="connection-status" hidden>
+    <span id="connection-message" role="status"></span>
+    <button id="reconnect">重新连接</button>
+  </div>
+  <main>
+    <section class="workspace" id="workspace" hidden>
+      <nav class="activity" aria-label="工作区活动栏">
+        <button data-activity="files" data-icon="folder" title="项目文件" aria-label="项目文件" aria-pressed="true"></button>
+        <button data-activity="outline" data-icon="outline" title="文档大纲" aria-label="文档大纲" aria-pressed="false"></button>
+        <button data-activity="attachments" data-icon="image" title="附件" aria-label="附件" aria-pressed="false"></button>
+        <button id="history-activity" data-icon="history" title="版本历史" aria-label="打开版本历史"></button>
+      </nav>
+      <aside class="files">
+        <div class="panel-header tree-header"><h2 id="activity-heading">项目文件</h2><div id="file-tools"><button id="new-file" class="icon-button" data-icon="plus" aria-label="新建文件" title="新建文件"></button><button id="upload-button" class="icon-button" data-icon="upload" title="上传文件" aria-label="上传文件"></button></div>
+          <input id="upload-files" type="file" multiple hidden>
+        </div>
+        <nav id="tree" aria-label="项目文件树"></nav>
+        <nav id="outline-panel" aria-label="文档大纲" hidden></nav>
+        <nav id="attachments-panel" aria-label="项目附件" hidden></nav>
+      </aside>
+      <div class="divider" id="divider-one" role="separator" tabindex="0" aria-label="调节左侧面板" aria-orientation="vertical"></div>
+      <section class="source">
+        <div id="editor-tabs" aria-label="编辑标签"></div>
+        <div class="panel-header source-header">
+          <h2 id="file-title" class="sr-only">选择源文件</h2>
+          <div class="controls">
+            <button class="editor-tool" data-wrap="bold" title="粗体" aria-label="粗体">B</button>
+            <button class="editor-tool" data-wrap="italic" title="斜体" aria-label="斜体"><i>I</i></button>
+            <button class="editor-tool" data-wrap="math" title="行内公式" aria-label="行内公式">∑</button>
+            <button id="search-file" class="icon-button" data-icon="search" title="查找（Ctrl+F）" aria-label="查找"></button>
+            <button id="show-smartdrop" class="smart-button" title="智能插入"><span data-icon="spark" aria-hidden="true"></span>智能插入</button>
+          </div>
+          <div class="controls source-status">
+            <button id="sync-forward" title="将此行定位到 PDF">定位 PDF</button>
+            <button id="save" data-icon="save" title="保存（Ctrl+S）" aria-label="保存"></button>
+          </div>
+        </div>
+        <p id="source-warning" role="status" hidden></p>
+        <div id="editor"></div>
+        <div class="editor-statusbar"><span id="editor-position">UTF-8</span><span id="save-status" role="status"></span><span id="editor-size"></span></div>
+      </section>
+      <div class="divider" id="divider-two" role="separator" tabindex="0" aria-label="调节右侧面板" aria-orientation="vertical"></div>
+      <section class="preview">
+        <div class="panel-header compile-header">
+          <h2>PDF 预览</h2>
+          <div class="controls compile-tools">
+            <label class="toggle"><input type="checkbox" id="auto-compile">自动编译</label>
+            <button id="compile" class="primary" title="编译（Shift 点击可强制重新编译）"><span data-icon="play" aria-hidden="true"></span>编译</button>
+          </div>
+        </div>
+        <div class="pdf-controls" id="pdf-controls" hidden>
+          <input id="jump-page" type="number" min="1" step="1" value="1" aria-label="跳转页码"><span id="page-total"></span><span id="page-number" class="sr-only"></span>
+          <button id="zoom-out" aria-label="缩小" title="缩小">−</button>
+          <select id="zoom" aria-label="PDF 缩放"><option value="fit">适应宽度</option><option value=".75">75%</option><option value="1">100%</option><option value="1.25">125%</option><option value="1.5">150%</option></select>
+          <button id="zoom-in" aria-label="放大" title="放大">+</button>
+          <label class="toggle"><input id="follow-edit" type="checkbox" checked>跟随编辑位置</label>
+        </div>
+        <div class="pdf-area" id="pdf-area" tabindex="0" aria-label="PDF 阅读区">
+          <p id="pdf-placeholder">编译成功后在此查看 PDF。</p>
+          <div id="pdf-pages"></div>
+        </div>
+        <p id="pdf-sync-tip" hidden>右键 PDF 正文可定位到源代码，也可按 Alt 双击。<button id="dismiss-pdf-tip" aria-label="关闭提示">×</button></p>
+        <section id="log-panel" aria-label="编译日志">
+          <div class="log-summary"><h2>编译日志</h2><span id="build-status" role="status">等待编译</span></div>
+          <p id="sync-status" role="status"></p>
+          <ul id="diagnostics" aria-label="中文编译诊断" hidden></ul>
+          <details id="raw-log" hidden>
+            <summary>展开原始编译过程</summary>
+            <pre id="build-log"></pre>
+          </details>
+        </section>
+      </section>
+    </section>
+  </main>
+  <div id="pdf-context-menu" class="pdf-context-menu" role="group" aria-label="PDF 操作" hidden>
+    <button id="pdf-context-copy" type="button">复制</button>
+    <button id="pdf-context-locate" type="button">定位到源代码</button>
+    <p id="pdf-context-status" hidden></p>
+  </div>
+  <p id="notice" class="notice" role="alert" hidden></p>
+
+  <section class="library" id="welcome" aria-label="项目主页" hidden>
+    <nav class="library-nav" aria-label="项目主页导航">
+      <button data-library="home" aria-current="page"><span data-icon="layout" aria-hidden="true"></span>项目主页</button>
+      <button data-library="recent"><span data-icon="history" aria-hidden="true"></span>最近打开</button>
+      <button data-library="templates"><span data-icon="files" aria-hidden="true"></span>模板中心</button>
+      <button data-library="runtime"><span data-icon="play" aria-hidden="true"></span>编译环境</button>
+      <button data-settings><span data-icon="settings" aria-hidden="true"></span>软件设置</button>
+    </nav>
+    <div class="library-main" id="projects-dialog">
+      <section class="library-hero" id="library-hero">
+        <div class="hero-quote">
+          <blockquote id="home-quote" aria-live="polite"><p id="quote-line"></p><cite id="quote-author"></cite></blockquote>
+          <div class="quote-controls"><button id="quote-prev" type="button" title="上一句" aria-label="上一句">‹</button><button id="quote-next" type="button" title="下一句" aria-label="下一句">›</button></div>
+        </div>
+        <p class="author-contact">联系作者：<a href="mailto:cangcha081@gmail.com">cangcha081@gmail.com</a> · GitHub：<a href="https://github.com/cangcha081-alt" target="_blank" rel="noopener noreferrer">cangcha081-alt</a></p>
+        <div class="controls">
+          <button id="welcome-project" class="primary"><span data-icon="plus" aria-hidden="true"></span>新建论文</button>
+          <button id="library-open">打开已有项目</button><button id="library-import">导入文件</button>
+        </div>
+      </section>
+      <section id="project-forms" class="library-forms" hidden>
+        <div class="dialog-header"><h2 id="project-form-title"></h2><button id="project-form-close" aria-label="关闭项目操作" title="关闭">×</button></div>
+    <form id="create-project" hidden>
+      <label>项目名称 <input id="project-name" required maxlength="80" placeholder="例如 我的学术论文"></label>
+      <label>模板 <select id="new-template">__UB_TEMPLATE_OPTIONS__</select></label>
+      <label>参考文献工具 <select id="new-bib"><option value="template">按模板配置</option><option value="bibtex">BibTeX</option><option value="biber">Biber</option></select></label>
+      <label><input id="new-split" type="checkbox">创建独立章节文件</label>
+      <button class="primary" type="submit" id="create-submit">新建中文论文</button>
+    </form>
+    <form id="open-project" hidden>
+      <label>已有项目的完整路径 <input id="folder-path" placeholder="D:\我的论文"></label>
+      <div class="controls"><button id="browse-folder" type="button">浏览…</button>
+        <button id="inspect-folder" type="button">检查项目结构</button>
+        <button type="submit">打开已有项目</button>
+        <button id="copy-folder" type="button">复制到工作区并打开</button></div>
+    </form>
+    <form id="import-project" hidden>
+      <label>导入 TeX 或项目 ZIP <input id="project-upload" type="file" accept=".tex,.zip"></label>
+      <label id="import-name-field" hidden>新项目名称 <input id="import-name" maxlength="80"></label>
+      <button id="import-confirm" type="submit" hidden>确认导入新项目</button>
+    </form>
+    <pre id="project-inspection" hidden></pre>
+    <p id="project-error" class="inline-error" role="status"></p>
+      </section>
+      <section id="library-recent">
+        <div class="library-heading"><h2>最近项目</h2><input id="project-search" type="search" placeholder="搜索本地项目" aria-label="搜索本地项目"></div>
+        <div id="recent-projects"></div>
+      </section>
+      <section id="template-center" hidden><div class="library-heading"><h2>模板中心</h2></div><div id="template-cards"></div></section>
+      <section id="library-runtime" hidden><div class="library-heading"><h2>编译环境</h2></div><div id="runtime" class="library-forms" role="status"></div><p id="runtime-path"></p></section>
+    </div>
+  </section>
+  <section id="settings-page" class="settings-page" aria-labelledby="settings-title" hidden>
+    <div class="settings-heading"><h1 id="settings-title">软件设置</h1><button id="close-settings" aria-label="关闭设置" title="关闭设置">×</button></div>
+    <div class="settings-grid">
+      <section><h2>外观</h2>
+        <label>主题 <select id="theme-mode"><option value="system">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select></label>
+        <fieldset><legend>强调色</legend><div id="accent-options"></div></fieldset>
+        <label><input id="setting-motion" type="checkbox">启用界面动画</label>
+        <label><input id="setting-glass" type="checkbox">悬浮层半透明</label>
+      </section>
+      <section><h2>编辑器与布局</h2>
+        <label>代码字体 <select id="code-font"></select></label>
+        <label>编辑器字号（px） <input type="number" id="code-size" min="10" max="32" step="1"></label>
+        <label>布局 <select id="default-layout"><option value="all">三栏</option><option value="editor">仅编辑区</option><option value="pdf">仅 PDF</option></select></label>
+        <label>方向 <select id="layout-order"><option value="standard">编辑区在左</option><option value="swapped">PDF 在左</option></select></label>
+      </section>
+      <section><h2>项目主页文案</h2><label for="quote-settings">每行一句，作者可用「｜」分隔</label>
+        <textarea id="quote-settings" rows="4" maxlength="2400"></textarea>
+        <div class="controls"><button id="quote-save" type="button">保存文案</button><button id="quote-default" type="button">恢复默认</button></div>
+        <p id="quote-status" role="status"></p>
+      </section>
+      <section><h2>关于 UnderBranch</h2><p>Lucent Workspace · v__UB_VERSION__</p><p id="settings-runtime"></p></section>
+    </div>
+  </section>
+  <dialog id="runtime-dialog" aria-labelledby="runtime-title">
+    <div class="dialog-header"><h2 id="runtime-title">编译环境</h2><button data-close="runtime-dialog" aria-label="关闭">×</button></div>
+    <p id="runtime-summary" role="status"></p>
+    <div id="runtime-tools"></div>
+    <div class="controls"><button id="runtime-refresh">重新检测</button><button id="runtime-verify">校验全部文件</button></div>
+  </dialog>
+  <dialog id="compile-dialog" class="floating-menu" aria-label="编译配置">
+    <div class="dialog-header"><h2>编译配置</h2><button data-close="compile-dialog" aria-label="关闭">×</button></div>
+    <label>入口 <select id="entry" aria-label="编译入口"></select></label>
+    <label>引擎 <select id="engine"><option value="xelatex">XeLaTeX</option><option value="pdflatex">pdfLaTeX</option></select></label>
+    <label>文献 <select id="bib"><option value="none">无</option><option value="bibtex">BibTeX</option><option value="biber">Biber</option></select></label>
+    <button id="typeset">排版设置</button>
+  </dialog>
+  <dialog id="file-actions-dialog" aria-labelledby="file-actions-heading">
+    <div class="dialog-header"><h2 id="file-actions-heading">项目文件</h2><button data-close="file-actions-dialog" aria-label="关闭">×</button></div>
+    <form id="file-action-form">
+      <p id="file-action-path"></p>
+      <label id="file-action-name">文件路径 <input id="file-action-input" maxlength="240" required placeholder="例如 chapters/draft.tex"></label>
+      <div class="controls"><button id="file-action-submit" type="submit" class="primary">新建文件</button><button id="file-action-delete" type="button">删除文件</button></div>
+      <p id="file-action-status" role="status"></p>
+    </form>
+  </dialog>
+  <dialog id="bib-dialog" aria-label="配置 Biber">
+    <div class="dialog-header"><h2>配置 Biber</h2><button data-close="bib-dialog">取消</button></div>
+    <p id="bib-status" role="status"></p>
+    <div id="bib-changes"></div>
+    <button id="bib-apply" disabled>备份并应用配置</button>
+  </dialog>
+  <dialog id="history-dialog" class="history-panel" aria-label="版本历史">
+    <div class="dialog-header"><h2>版本历史</h2><button data-close="history-dialog">关闭</button></div>
+    <p id="history-status" role="status"></p>
+    <div class="controls presets"><label>版本 <select id="history-version"></select></label>
+      <label>预览源文件 <select id="history-file"></select></label></div>
+    <pre id="history-content"></pre>
+    <p>恢复会替换当前项目文件，并先保存当前版本。</p>
+    <button id="history-restore" disabled>确认恢复所选版本</button>
+  </dialog>
+  <dialog id="smartdrop-dialog" aria-labelledby="smartdrop-heading">
+    <div class="dialog-header"><h2 id="smartdrop-heading"><span data-icon="spark" class="smart-icon" aria-hidden="true"></span>智能插入</h2><button data-close="smartdrop-dialog">关闭</button></div>
+    <div class="smart-scroll">
+    <div class="smart-source">
+      <div id="smart-source-copy"><strong id="image-name"></strong><p id="conversion-state" role="status"></p></div>
+      <div id="smart-thumbnails" aria-label="图片缩略图" hidden></div>
+    </div>
+    <form id="conversion">
+      <div class="smart-input">
+        <label>输入格式
+          <select id="format"><option value="markdown">Markdown</option><option value="html">HTML 富文本</option><option value="tsv">Excel / TSV</option><option value="csv">CSV</option><option value="docx">Word / DOCX</option><option value="xlsx">Excel / XLSX</option><option value="image">PNG / JPEG</option><option value="text">纯文本</option><option value="latex">LaTeX</option><option value="math">数学公式</option></select>
+        </label>
+        <label class="pick-file">选择文件<input id="smart-file" type="file" multiple accept=".md,.markdown,.html,.txt,.tex,.csv,.tsv,.docx,.xlsx,image/png,image/jpeg"></label>
+      </div>
+      <div id="drop-zone">
+        <label for="smart-text">粘贴内容，或将文件拖到这里</label>
+        <textarea id="smart-text" rows="3"></textarea>
+      </div>
+    </form>
+    <div class="smart-configuration">
+      <section id="smart-properties" hidden>
+        <h3>排版设置</h3>
+      <div id="math-controls" class="smart-input" hidden><label>公式排版 <select id="math-mode"><option value="inline">行内公式</option><option value="display">独立公式</option><option value="numbered">编号公式</option></select></label></div>
+      <div id="image-controls" class="smart-input" hidden>
+        <label>图注 <input id="caption" maxlength="180"></label>
+        <label>图片标签 <input id="image-label" maxlength="100" placeholder="自动生成"></label>
+        <label>宽度（%） <input id="image-width" type="number" min="1" max="100" value="80"></label>
+        <label>浮动位置 <select id="placement"><option>htbp</option><option>h</option><option>ht</option><option>t</option><option>b</option><option>p</option></select></label>
+        <label>图片对齐 <select id="image-align"><option value="center">居中</option><option value="left">左对齐</option><option value="right">右对齐</option></select></label>
+      </div>
+      <div id="batch-images"></div>
+      <div id="sheet-controls" class="smart-input" hidden>
+        <label>工作表 <select id="sheet"></select></label><label>单元格范围 <input id="sheet-range" placeholder="例如 A1:D10"></label>
+      </div>
+      <div id="table-controls" class="smart-input" hidden>
+        <label>表格标题 <input id="table-caption" maxlength="180"></label>
+        <label>表格标签 <input id="table-label" maxlength="100"></label>
+        <label>表格宽度（%） <input id="table-width" type="number" min="1" max="100" value="100"></label>
+        <label>表格样式 <select id="table-style"><option value="booktabs">三线表</option><option value="grid">网格线</option></select></label>
+        <label>列对齐 <select id="table-align"><option value="l">左对齐</option><option value="c">居中</option><option value="r">右对齐</option></select></label>
+        <label>表格位置 <select id="table-placement"><option>htbp</option><option>h</option><option>ht</option><option>t</option><option>b</option><option>p</option></select></label>
+        <label><input type="checkbox" id="table-fit">适应页面宽度</label>
+        <label><input type="checkbox" id="table-header">第一行作为表头</label>
+      </div>
+      </section>
+    </div>
+    <section id="conversion-preview" hidden>
+      <p id="dependencies"></p><p id="conversion-warnings"></p>
+      <details id="smart-structure"><summary>查看识别结构</summary><div id="structure-preview" aria-label="文档结构预览"></div></details>
+      <details><summary>查看生成的 LaTeX 代码</summary><pre id="latex-preview"></pre></details>
+    </section>
+    <p id="smart-error" class="inline-error" role="alert"></p>
+    </div>
+    <div class="smart-footer" id="smart-footer">
+      <p id="smart-position"></p>
+      <div class="controls"><button id="keep-attachment" disabled>保存到附件</button><button id="insert" class="primary" disabled>直接插入</button></div>
+    </div>
+  </dialog>
+  <dialog id="attachment-dialog" aria-labelledby="attachment-heading">
+    <div class="dialog-header"><h2 id="attachment-heading">附件</h2><button data-close="attachment-dialog">关闭</button></div>
+    <p id="attachment-status" class="inline-error" role="status"></p>
+    <img id="attachment-image" alt="原图预览" hidden>
+    <details id="attachment-text-view"><summary>查看原内容</summary><pre id="attachment-original"></pre></details>
+    <h3>LaTeX 代码</h3><pre id="attachment-code"></pre>
+    <div class="controls"><button id="attachment-insert" class="primary">插入当前光标</button><button id="attachment-adjust" hidden>调整图片</button><button id="attachment-download">下载原文件</button></div>
+    <section id="attachment-properties" aria-label="图片排版设置" hidden></section>
+  </dialog>
+  <dialog id="layout-dialog" class="floating-menu" aria-label="布局">
+    <div class="dialog-header"><h2>布局</h2><button data-close="layout-dialog">关闭</button></div>
+    <div class="controls presets"><button data-layout="all">三栏</button><button data-layout="pdf">仅 PDF</button><button data-layout="editor">仅编辑区</button><button id="swap-panels">交换编辑与预览</button></div>
+    <div class="controls presets"><label><input type="checkbox" id="show-files">项目文件</label><label><input type="checkbox" id="show-source">编辑区</label><label><input type="checkbox" id="show-preview">PDF 预览</label></div>
+  </dialog>
+  <dialog id="typeset-dialog" aria-label="排版">
+    <div class="dialog-header"><h2>排版</h2><button data-close="typeset-dialog">关闭</button></div>
+    <form id="typeset-form">
+      <label>模板 <select id="typeset-template">__UB_TEMPLATE_OPTIONS__</select></label>
+      <label>正文字体 <select id="typeset-font"><option value="song">宋体</option><option value="hei">黑体</option><option value="kai">楷体</option><option value="fang">仿宋</option></select></label>
+      <label>正文字号（px） <input id="typeset-size" type="number" min="6" max="96" step="any" value="12" required></label>
+      <p>切换模板会使用独立入口。单入口项目从现有模板区块复制正文，各入口可以独立编辑。投稿模板请在新建时选择。</p>
+      <p id="typeset-error" class="inline-error" role="status"></p>
+      <button class="primary" type="submit">应用排版</button>
+    </form>
+  </dialog>
+  <dialog id="export-dialog" aria-label="导出项目">
+    <div class="dialog-header"><h2>导出</h2><button data-close="export-dialog">关闭</button></div>
+    <div class="controls presets"><button data-export="pdf" class="primary">PDF 文档</button><button data-export="zip">项目 ZIP</button>
+      <label><input id="export-preview" type="checkbox">包含最近成功的 PDF</label></div>
+    <div class="controls presets"><button data-export="md">转换 Markdown</button><button data-export="docx">转换 Word</button><button data-export="tex">导出完整 TeX</button></div>
+    <p>项目 ZIP 保留源文件、附件及文献。Markdown 和 Word 导出可转换的结构。</p>
+    <p id="export-error" role="status"></p>
+  </dialog>
+</body>
+</html>
